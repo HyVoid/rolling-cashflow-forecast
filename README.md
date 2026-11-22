@@ -34,6 +34,19 @@ Want to take a closer look before downloading? You can preview the spreadsheet i
 
 > **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
 
+
+## Questions, Feedback & Product Updates
+
+This toolkit is designed around practical 16-week direct-method cash forecasting and open po/so commitment timing workflows. Feedback helps identify unclear assumptions, missing scenarios, calculation issues, and improvements to the decision process.
+
+- **Questions & workflow fit:** [Ask about commitment capture, PO/SO-to-invoice deduplication, payment milestone timing, AR collections, AP outflows, weekly cash mapping, cash troughs, or minimum reserve alerts](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Ideas & improvements:** [Suggest additional cash event types, payment-term assumptions, commitment controls, scenario stress tests, or liquidity dashboard outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Report a technical problem:** [Open the rolling-cashflow-forecast issue form](https://github.com/HyVoid/rolling-cashflow-forecast/issues/new?template=bug-report.yml).
+- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+Do not post bank statements, customer or supplier identities, account numbers, invoices, purchase contracts, lender reports, payroll data, or confidential cash positions. Use fictional counterparties, dates, amounts, and reference IDs.
+Use the smallest reproducible example possible. Include the relevant worksheet, input field, date or scenario, and expected versus actual result. Browser demos and spreadsheet previews should be described separately from the downloadable Excel workbook when reporting an environment-specific issue.
+
 ---
 
 ## Why Accrual Accounting Fails to Prevent Short-Term Cash Shortfalls
