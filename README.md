@@ -1,6 +1,8 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
 # 16-Week Rolling Cash Flow Forecast Excel Template: Direct-Method Liquidity Planner, PO Commitment Tracker & Working Capital Model
+<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
+
 
 <div align="center">
 
@@ -33,10 +35,6 @@ The **16-Week Rolling Cash Flow Forecast Workbook** gives you corporate-grade ca
 - **Free (Pay What You Want):** Download the full, unlocked Excel workbook for $0—or contribute whatever it is worth to your workflow.
 
 ---
-
-## Visual Preview: 16-Week Cash Timeline & Shortfall Alert Dashboard
-
-<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
 
 ### Try Before You Download
 
