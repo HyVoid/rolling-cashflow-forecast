@@ -1,291 +1,267 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Modèle Excel de prévision glissante de trésorerie sur 16 semaines : planificateur de liquidité par la méthode directe, suivi des engagements de bons de commande & modèle de fonds de roulement
+# Modèle Excel de prévision de trésorerie glissante sur 16 semaines : planificateur de liquidités par la méthode directe, suivi des engagements de bons de commande et modèle de fonds de roulement
+<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
+
 
 <div align="center">
 
-![License](https://img.shields.io/badge/license-Apache%202.0-blue)
+![Price](https://img.shields.io/badge/price-Free%20%2F%20Pay%20What%20You%20Want-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Microsoft%20Excel-217346)
-![Focus](https://img.shields.io/badge/focus-Working%20Capital%20%26%20Treasury-orange)
+![Formulas](https://img.shields.io/badge/macros-None%20%28100%25%20Native%20Excel%29-blue)
+![Focus](https://img.shields.io/badge/focus-Working%20Capital%20%26%20Cash%20Flow-orange)
+![License](https://img.shields.io/badge/license-Apache%202.0-lightgrey)
 
-**Une feuille de calcul de prévision glissante de trésorerie sur 16 semaines par la méthode directe, construite dans Microsoft Excel pour les entreprises de négoce, d'import/export, de e-commerce avec stocks et de fabrication qui gèrent des bons de commande (PO) ouverts, des prépaiements fournisseurs, des acomptes clients et un fonds de roulement à court terme.**
+**Repérez les insuffisances de trésorerie 6–12 semaines à l'avance — sans avoir à construire un modèle complexe à partir de zéro.**
 
-[Lancer la démo interactive du simulateur de trésorerie glissante sur 16 semaines](https://hyvoid.github.io/rolling-cashflow-forecast/) ·
+Une feuille de calcul de prévision de trésorerie glissante sur 16 semaines, par la méthode directe, prête à l'emploi et conçue dans Microsoft Excel pour les équipes de commerce de gros, d'import/export, de e-commerce avec stocks et de fabrication qui gèrent des bons de commande (PO) ouverts, des acomptes fournisseurs, des prépaiements clients et un fonds de roulement serré.
 
-[Télécharger le classeur Excel complet de prévision glissante de trésorerie sur 16 semaines](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)
+**[Obtenir le classeur Excel complet — Gratuit / Payez ce que vous voulez →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+
+[Essayer la démo interactive dans le navigateur](https://hyvoid.github.io/rolling-cashflow-forecast/) · [Aperçu de la feuille de calcul dans Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
 </div>
 
-**Le classeur de prévision glissante de trésorerie sur 16 semaines** est un **planificateur de liquidité à court terme Microsoft Excel** automatisé et un **suivi de trésorerie des engagements ouverts**. Allant au-delà des **modèles de flux de trésorerie sur 13 semaines** standards pour couvrir des délais complets d'approvisionnement et de production de 110 jours, il consolide les **comptes clients (AR)**, les **comptes fournisseurs (AP)**, les **commandes clients (SO) non facturées** et les **bons de commande (PO) engagés** dans une chronologie de trésorerie hebdomadaire unique — signalant les insuffisances de fonds de roulement et les franchissements du tampon de trésorerie minimal plusieurs semaines avant les échéances de paiement.
+---
+
+## Pourquoi utiliser ce modèle ? (Une visibilité clé en main en 5 minutes)
+
+Si vous gérez la trésorerie d'une entreprise de stocks, de commerce de gros, de fabrication ou de e-commerce, vous n'avez pas besoin d'un système ERP coûteux — vous avez simplement besoin d'une réponse claire à une question avant de signer votre prochain bon de commande : **« Aurons-nous suffisamment de liquidités sur le compte bancaire dans six semaines ? »**
+
+Le **classeur de prévision de trésorerie glissante sur 16 semaines** vous offre une visibilité de trésorerie de niveau entreprise dans un simple fichier Microsoft Excel que vous pouvez utiliser dès aujourd'hui. Allant au-delà des **modèles de flux de trésorerie standard sur 13 semaines** pour couvrir des cycles complets de production et d'expédition de 110 jours, il consolide les **comptes clients (AR)**, les **comptes fournisseurs (AP)**, les **commandes clients (SO) non facturées** et les **bons de commande (PO) ouverts** dans une chronologie hebdomadaire automatisée — et signale les franchissements du tampon de trésorerie plusieurs semaines avant les échéances de virement.
+
+- **Prêt à l'emploi :** tableau de bord préconstruit, chronologie glissante hebdomadaire automatisée et alertes instantanées en rouge. Saisissez simplement votre solde bancaire et vos commandes ouvertes.
+- **Zéro macro, zéro boîte noire :** construit avec des formules Microsoft Excel natives et 100% transparentes, pour que vous puissiez inspecter, vérifier et expliquer chaque chiffre à votre responsable, vos partenaires ou votre prêteur.
+- **Gratuit (payez ce que vous voulez) :** téléchargez le classeur Excel complet et non verrouillé pour $0 — ou contribuez selon la valeur qu'il apporte à votre flux de travail.
 
 ---
 
-## Aperçu visuel : chronologie de trésorerie sur 16 semaines et tableau de bord d'alertes de seuil
+### Essayez avant de télécharger
 
-<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
+- **Simulateur web interactif :** testez comment les acomptes fournisseurs, les retards d'expédition et les conditions de paiement font évoluer votre solde de trésorerie hebdomadaire, directement dans votre navigateur : **[Lancer la démo interactive de prévision de trésorerie sur 16 semaines](https://hyvoid.github.io/rolling-cashflow-forecast/)**
+- **Aperçu de la feuille de calcul en direct :** examinez les onglets, la mise en page et la structure avant de récupérer le fichier : **[Voir l'aperçu de la feuille de calcul sur Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-> Testez la cartographie hebdomadaire des engagements et les alertes de seuil de liquidité dans votre navigateur : [Démo interactive de prévision de trésorerie par la méthode directe sur 16 semaines](https://hyvoid.github.io/rolling-cashflow-forecast/)
+> **Note de compatibilité :** l'aperçu Google Sheets est destiné à une inspection visuelle rapide et peut afficher occasionnellement des avertissements `#NAME?` en raison de formules propres à Excel. Téléchargez et ouvrez le fichier `.xlsx` dans Microsoft Excel pour bénéficier de toutes les fonctionnalités automatisées.
 
 ---
 
-## Pourquoi la comptabilité d'exercice ne prévient pas les pénuries de trésorerie à court terme
+## Le problème : pourquoi les entreprises rentables manquent quand même de trésorerie
 
-Les entreprises de négoce, de fabrication et de produits physiques rentables connaissent régulièrement des crises de liquidité aiguës pendant les phases de croissance. Ces pénuries de trésorerie surviennent parce que les **acomptes clients**, les **facturations à jalons de progression**, les **prépaiements fournisseurs contractuels** et les **conditions de paiement Net 30/60/90 échelonnées** interviennent plusieurs semaines avant qu'une facture comptable ne soit jamais comptabilisée au grand livre.
+Les entreprises de produits en croissance rapide sont régulièrement frappées par des crises de trésorerie — même lorsque leur compte de résultat (P&L) semble sain. Pourquoi ? Parce que votre logiciel comptable (QuickBooks, Xero, etc.) ne suit la trésorerie qu'**après** l'émission d'une facture client ou fournisseur.
 
-**Le workflow réactif solde bancaire & AR/AP (risque de défaut élevé) :**
+Dans les chaînes d'approvisionnement physiques, la trésorerie est engagée **des semaines avant même qu'une facture existe** — via les acomptes d'usine, les soldes avant expédition, les factures de fret et les conditions clients Net 30/60/90.
+
+**L'ancienne méthode : vérifier votre solde bancaire et vos états de balance âgée (trop tard pour réagir)**
 
 ```text
-Supplier wire due date arrives
--> Finance checks current bank balance and billed AP aging
--> Unbilled PO prepayments and freight commitments overlooked
--> Working capital shortfall discovered 48 hours before wire deadline
-
+Supplier wire is due this Friday
+-> You check your bank balance and AP aging report
+-> Unbilled PO deposits and incoming freight wires were never on the report
+-> Cash shortfall discovered 48 hours before payment deadline
 ```
 
-**Le workflow proactif de prévision des engagements sur 16 semaines (contrôle pré-décision) :**
+**La meilleure méthode : la prévision des engagements sur 16 semaines (contrôler avant de s'engager)**
 
 ```text
-New customer order or supplier Purchase Order (PO) proposed
--> Prepayment and balance milestones logged once in the commitment ledger
--> 16-week rolling cash flow timeline updates automatically
--> Liquidity gap and minimum buffer breach flagged 6–12 weeks in advance
-
+New customer order or supplier Purchase Order (PO) comes in
+-> You log the deposit and balance dates once in the tracker
+-> The 16-week cash timeline updates automatically
+-> Any cash dip below your safety buffer is flagged 6–12 weeks early
 ```
 
-Les directeurs financiers, les contrôleurs de gestion et les responsables des opérations ont besoin d'une visibilité de liquidité avant la décision. Avant de signer un bon de commande fournisseur ou d'accorder des conditions Net 60 à un acheteur en gros, les opérateurs doivent vérifier que le point bas de trésorerie hebdomadaire reste au-dessus de la réserve de trésorerie opérationnelle minimale de l'entreprise.
+Avant d'approuver un gros bon de commande d'usine ou d'accorder des conditions Net 60 à un acheteur en gros, vous pouvez tester l'impact exact sur votre solde bancaire — et arriver à chaque réunion hebdomadaire avec des chiffres clairs plutôt que des suppositions.
 
 ---
 
-## La logique métier et la méthodologie : prévision des engagements par la méthode directe
+## Un exemple concret : la crise de trésorerie de $20,000 cachée dans un mois « rentable »
 
-Ce classeur résout le **problème de cécité du fonds de roulement pré-facture** en combinant la **prévision glissante de trésorerie par la méthode directe** avec le **dédoublonnage des engagements de la commande à la facture**.
+Imaginez que vous partiez avec **$10,000 sur le compte bancaire**. Vous remportez une **commande client de $100,000** et passez un **bon de commande fournisseur associé de $50,000** :
 
-### Le problème commercial : l'écart de calendrier entre l'exercice et la trésorerie dans les chaînes d'approvisionnement physiques
+- **Semaine 5 (sortie de trésorerie) :** vous devez au fournisseur un solde de **$30,000** (60%) à l'arrivée des marchandises.
+- **Semaine 6 (entrée de trésorerie) :** votre client règle son solde de **$70,000** (70%) avant l'expédition.
 
-Les logiciels comptables standards (QuickBooks, Xero, NetSuite GL) ne reconnaissent les événements financiers que lorsqu'une **facture** ou une **facture fournisseur** est émise. Cependant, dans la fabrication, la distribution en gros et les opérations d'importation, la trésorerie est juridiquement engagée au **niveau de la commande** :
-
-1. **Sorties de trésorerie d'approvisionnement :** une usine exige un acompte de 30% à l'émission du bon de commande (PO) et un solde de 70% au connaissement (B/L) ou à l'arrivée entrepôt — plusieurs semaines avant la comptabilisation d'une facture fournisseur AP formelle.
-2. **Entrées de trésorerie des ventes :** un client B2B verse un acompte de 25% à la confirmation de la commande client (SO) et le solde restant de 75% soit avant expédition, soit en Net 30/60 après livraison.
-3. **Pourquoi 16 semaines battent les modèles standard de 13 semaines :** une prévision de trésorerie d'entreprise standard sur 13 semaines (90 jours) s'interrompt juste avant qu'un cycle de production de 60 jours plus un transit maritime de 30 jours plus un encaissement client Net 30 ne soit soldé. Étendre la fenêtre glissante à **16 semaines (112 jours)** capture l'intégralité du cycle de conversion de trésorerie, de l'acompte initial du PO à l'encaissement final du client.
-
-### La méthodologie centrale : cartographie déterministe de la trésorerie en trois étapes
-
-Au lieu de projeter la trésorerie à partir de moyennes du compte de résultat, le classeur exécute un calcul déterministe en trois étapes sur une fenêtre glissante de 16 semaines ($t \in [1, 16]$) :
-
-1. **Moteur de dédoublonnage engagement-facture :**
-
-$$\text{Active Cash Events} = \{ \text{Billed AR} \} \cup \{ \text{Billed AP} \} \cup \{ \text{Open SOs} \setminus \text{Invoiced SOs} \} \cup \{ \text{Open POs} \setminus \text{Billed POs} \}$$
-
-
-
-*Effet métier :* lorsqu'un bon de commande se convertit en facture fournisseur formelle dans votre système comptable, le drapeau de dédoublonnage exclut la ligne PO d'origine afin que la sortie de trésorerie ne soit jamais comptée deux fois.
-2. **Traduction des dates de jalons en décalages :**
-Chaque engagement actif est décomposé en tranches de trésorerie discrètes (par exemple, tranche d'acompte + tranche de solde) mappées vers des semaines civiles cibles en fonction des dates de déclenchement opérationnelles (date de commande, date d'expédition estimée, date d'arrivée estimée ou date de facture) plus les conditions de paiement contractuelles ($\Delta \text{Days}$).
-3. **Évaluation glissante hebdomadaire de la liquidité et des franchissements de la zone de sécurité :**
-
-$$\text{Ending Cash}_{w} = \text{Opening Cash}_{w} + \sum \text{Committed Inflows}_{w} - \sum \text{Committed Outflows}_{w}$$
-
-
-$$\text{Liquidity Variance}_{w} = \text{Ending Cash}_{w} - \text{Minimum Safe Cash Threshold}$$
-
-
-
-*Effet métier :* toute semaine où $\text{Ending Cash}_{w} < \text{Minimum Safe Cash Threshold}$ déclenche une alerte visuelle immédiate et isole le PO exact ou la ligne AR retardée qui provoque le point bas du fonds de roulement.
-
----
-
-## Trois pièges du fonds de roulement dans les feuilles de calcul de trésorerie manuelles
-
-### Piège 1 : se fier aux rapports mensuels de compte de résultat et de balance âgée AR/AP facturée pour la liquidité
-
-Les rapports de balance âgée standards des comptes clients et des comptes fournisseurs n'affichent que les **transactions facturées**.
-
-Considérez un importateur détenant $80,000 d'acomptes clients non facturés et faisant face à $60,000 de soldes d'usine contractuels dus à l'arrivée du conteneur le mois prochain. Aucune de ces obligations n'apparaît au compte de résultat ni dans la balance âgée AP standard tant que le stock n'est pas dédouané et que les factures fournisseurs ne sont pas saisies. Gérer la trésorerie hebdomadaire à partir d'états d'exercice mensuels laisse l'équipe financière avec quatre à six semaines de retard sur les engagements de trésorerie réels.
-
-### Piège 2 : suivi cloisonné entre les commandes clients (CRM) et les bons de commande (approvisionnement)
-
-Lorsque l'équipe commerciale accepte un acompte client de 30% le lundi et que l'équipe achats s'engage sur un prépaiement fournisseur de 40% le jeudi, les deux actions puisent dans le même compte bancaire opérationnel. Pourtant, dans la plupart des PME, les engagements commerciaux vivent dans un CRM ou une feuille de commandes tandis que les PO fournisseurs vivent dans un tableau de suivi d'approvisionnement séparé.
-
-Maintenir des feuilles de calcul déconnectées pour les entrées clients et les sorties fournisseurs empêche les opérateurs de voir la **position de trésorerie nette hebdomadaire** lorsque les dates de réalisation glissent ne serait-ce que d'une semaine.
-
-### Piège 3 : points bas de trésorerie intra-mois cachés dans des totaux mensuels positifs
-
-Une synthèse mensuelle de flux de trésorerie peut afficher un solde de trésorerie net sain et positif à la fin du mois tout en masquant un découvert fatal de plusieurs jours en semaine 2 ou semaine 3.
-
-Les pénuries de trésorerie hebdomadaires émergent du décalage de calendrier entre six variables opérationnelles :
-
-* Solde bancaire opérationnel d'ouverture
-* Dates de réception des acomptes clients et des jalons
-* Conditions d'encaissement du solde client final (par exemple, avant expédition vs. Net 30)
-* Dates de virement des prépaiements PO fournisseurs et des marchandises à l'arrivée
-* Décaissements de fret, droits de douane et dédouanement
-* Accélération du volume de commandes pendant les pics de production saisonniers
-
-Mapper chaque engagement à une fenêtre hebdomadaire spécifique de 7 jours expose les points bas de trésorerie intra-mois alors qu'il vous reste encore 6 à 10 semaines pour négocier les conditions fournisseurs, accélérer les encaissements clients ou tirer sur une ligne de crédit renouvelable.
-
----
-
-## À qui s'adresse ce modèle Excel de prévision glissante de trésorerie sur 16 semaines
-
-Conçu pour les équipes financières opérationnelles et les entrepreneurs qui ont besoin d'une **prévision de trésorerie par la méthode directe dans Microsoft Excel** sans les coûts des logiciels TMS d'entreprise :
-
-| Rôle et persona de recherche | Scénario opérationnel spécifique et cas d'usage du modèle |
-| --- | --- |
-| **Directeurs financiers et contrôleurs de gestion** *(Modèle Excel de prévision de trésorerie sur 16 semaines / 13 semaines)* | Remplacez les rapprochements bancaires manuels du vendredi par une prévision de liquidité glissante sur 16 semaines par la méthode directe qui signale les franchissements de la zone de sécurité de trésorerie 6 à 12 semaines à l'avance. |
-| **Directeurs de la chaîne d'approvisionnement et des opérations** *(Suivi des flux de trésorerie des bons de commande et des prépaiements)* | Simulez l'impact de trésorerie hebdomadaire exact de la passation d'un gros PO d'usine saisonnier ou du report d'une date d'expédition avant de signer les contrats fournisseurs. |
-| **Fondateurs et PDG à forte intensité de stocks** *(Feuille de calcul de fonds de roulement et de runway)* | Maintenez un tableau de bord prospectif unique de la liquidité opérationnelle nette à travers une expansion rapide des SKU, la réalisation en gros et les cycles de constitution de stocks. |
-| **Responsables achats et approvisionnement** *(Planificateur des acomptes et des conditions de paiement fournisseurs)* | Évaluez les exigences de prépaiement des fournisseurs (par exemple, conditions 30/70 vs. 50/50) par rapport à la disponibilité de trésorerie hebdomadaire réellement projetée. |
-| **CFO à temps partagé et CPA conseil** *(Modèle de trésorerie à court terme et de redressement)* | Déployez un outil de contrôle de flux de trésorerie hebdomadaire standardisé et prêt pour l'audit pour des clients PME confrontés à un fonds de roulement tendu ou à des covenants de reporting bancaire. |
-
----
-
-## Cas d'usage réels : résoudre les scénarios de fonds de roulement et de liquidité pré-facture
-
-### Scénario A : importateurs/exportateurs et distributeurs en gros gérant les prépaiements d'usine 30/70
-
-Les importateurs paient régulièrement 30% à la passation du PO et 70% au connaissement ou à l'arrivée au port, tandis que les acheteurs de détail en gros paient en Net 30 ou Net 60 après la livraison entrepôt. En consignant les PO ouverts et les SO en gros dans la **chronologie de trésorerie sur 16 semaines**, le contrôleur voit le point bas exact du fonds de roulement de 4 à 8 semaines entre le paiement de l'usine outre-mer et l'encaissement auprès du détaillant national.
-
-### Scénario B : fabricants sous contrat et constructeurs d'équipements sur mesure suivant la facturation à jalons
-
-Les fabricants réalisant des constructions multi-étapes encaissent des paiements de progression clients (par exemple, 40% d'acompte, 30% au sous-assemblage, 30% avant expédition) tout en achetant les matières premières d'avance. Lorsqu'un jalon de production glisse de deux semaines, la mise à jour de la date d'expédition estimée dans le classeur décale automatiquement l'entrée de trésorerie client en aval et révèle si les dettes fournisseurs en matières premières franchiront la réserve de trésorerie minimale.
-
-### Scénario C : CFO à temps partagé animant des cellules de crise de trésorerie hebdomadaires et le reporting de covenants bancaires
-
-Pendant les redressements de fonds de roulement ou les tirages saisonniers de ligne de crédit, les banques et les équipes de direction exigent une prévision de trésorerie directe hebdomadaire transparente (souvent demandée sous forme de rapport de flux de trésorerie glissant sur 13 ou 16 semaines). Ce modèle fournit des analyses détaillées au niveau des transactions montrant précisément quelles factures clients et quels PO fournisseurs pilotent le flux de trésorerie net de chaque semaine.
-
----
-
-## Ce que le classeur suit : correspondance entre points de douleur et solutions
-
-| Point de douleur en gestion de trésorerie | Exigence de recherche à haute fréquence | Solution intégrée au classeur Excel |
-| --- | --- | --- |
-| **PO non facturés absents des prévisions de trésorerie** | *Comment inclure les bons de commande ouverts dans une prévision de trésorerie Excel* | **Registre unifié des engagements ouverts :** capture les AR facturés, les AP facturés, les commandes clients non facturées et les bons de commande ouverts dans une seule table de saisie structurée. |
-| **Double comptage des PO après facturation** | *Empêcher les doublons de PO et de factures dans la projection de trésorerie* | **Dédoublonnage automatisé PO-vers-facture :** identifie et exclut les bons de commande déjà convertis en factures AP formelles afin que chaque dollar ne soit compté qu'une seule fois. |
-| **Découverts intra-mois et pénuries surprises** | *Modèle de prévision de trésorerie glissante hebdomadaire avec alertes de trésorerie basse* | **Couche d'alertes de seuil configurable :** compare la trésorerie de fin de semaine projetée à votre solde de trésorerie minimale de sécurité personnalisé et met en évidence les semaines de franchissement en temps réel. |
-| **Estimations d'expédition et de livraison périmées** | *Modèle de flux de trésorerie dynamique basé sur les dates d'expédition et les conditions de paiement* | **Mappage automatisé des conditions en semaines :** traduit les dates opérationnelles (date d'expédition estimée, date d'arrivée, date de facture) et les conditions de paiement en fenêtres de trésorerie hebdomadaires exactes. |
-| **Contrôles d'approbation pré-engagement lents** | *Tester l'impact de trésorerie d'un nouveau bon de commande fournisseur avant d'acheter* | **Bac à sable de liquidité pré-décision :** saisissez un PO proposé ou une commande client pour voir immédiatement si le nouvel engagement crée un déficit de trésorerie à 6 à 16 semaines. |
-
----
-
-## Étude de cas : cécité de l'exercice mensuel vs. visibilité glissante de trésorerie sur 16 semaines
-
-**Profil de l'entreprise :** importateur de biens de consommation réalisant $2M–$10M de chiffre d'affaires annuel, opérant avec des conditions d'acomptes clients mixtes, des calendriers de prépaiement fournisseurs outre-mer et une équipe financière restreinte à un seul gestionnaire.
-
-**La panne opérationnelle :** chaque semaine, le responsable financier passait deux heures à recouper les commandes clients du CRM, les reçus d'acomptes clients, les PO d'usine ouverts et les calendriers d'arrivée du fret dans des feuilles de calcul déconnectées. Malgré un flux de trésorerie net mensuel positif sur le papier, l'entreprise a subi deux pénuries de trésorerie d'urgence en un seul trimestre — toutes deux découvertes moins de 48 heures avant l'échéance des virements fournisseurs internationaux.
-
-### Comparaison : feuilles AR/AP déconnectées vs. modèle automatisé d'engagements sur 16 semaines
-
-| Opération de trésorerie | Feuilles de calcul manuelles déconnectées (avant) | Classeur automatisé de flux de trésorerie glissant sur 16 semaines (après) |
-| --- | --- | --- |
-| **Architecture des données d'engagements** | Feuilles de ventes CRM cloisonnées, tableaux de suivi des PO d'approvisionnement et exports AR/AP comptables | **Registre d'engagements unifié unique** couvrant AR, AP, SO ouverts et PO ouverts avec dédoublonnage |
-| **Temps de préparation de la prévision hebdomadaire** | ~2 heures de VLOOKUP manuels et de recoupements de dates chaque vendredi | **Moins de 5 minutes par semaine** ; la fenêtre glissante de 16 semaines se met à jour dynamiquement à la saisie des dates |
-| **Visibilité des prépaiements pré-facture** | Aveugle aux acomptes fournisseurs et aux soldes de jalons tant que les factures fournisseurs ne sont pas comptabilisées | **Mappage complet des jalons** à travers les tranches d'acompte, les paiements avant expédition et les virements de livraison |
-| **Fenêtre de détection des insuffisances de liquidité** | Découverte 24 à 48 heures avant l'échéance du virement (tirages de crédit d'urgence forcés) | **Signalée 6 à 12 semaines à l'avance** via des alertes automatisées de franchissement du seuil de trésorerie minimale |
-
-### Le point d'inflexion exact que ce classeur met en évidence
-
-Considérez une **commande client de $100,000** et le **bon de commande fournisseur de $50,000** qui lui est lié, à partir d'un **solde de trésorerie d'ouverture de $10,000** :
-
-* **Solde du PO fournisseur ($30,000 de sortie) :** 60% dus à l'arrivée des marchandises en **semaine 5**.
-* **Solde de la SO client ($70,000 d'entrée) :** 70% dus avant l'expédition entrepôt en **semaine 6**.
-
-| Granularité de reporting | Position de trésorerie nette semaine 5 | Position de trésorerie nette semaine 6 | Conclusion opérationnelle |
+| Mode de suivi de la trésorerie | Solde de trésorerie semaine 5 | Solde de trésorerie semaine 6 | Conséquence pour votre entreprise |
 | --- | --- | --- | --- |
-| **Synthèse mensuelle de trésorerie traditionnelle** | *Cachée dans le total mensuel* | **+$50,000 de trésorerie fin de mois** | Feu vert fallacieux ; la finance approuve les conditions sans voir le défaut de milieu de mois |
-| **Modèle glissant hebdomadaire sur 16 semaines** | **−$20,000 de pénurie de trésorerie** ($10K − $30K) | **+$50,000 de redressement** (−$20K + $70K) | **Signale le déficit de $20,000 de la semaine 5 avec 5 semaines d'avance**, permettant à l'équipe d'aligner les conditions de virement fournisseur sur la réception client |
+| **Synthèse mensuelle standard** | *Cachée dans le total mensuel* | **+$50,000 de trésorerie en fin de mois** | Excellent sur le papier — vous validez l'affaire et êtes pris au dépourvu en milieu de mois. |
+| **Modèle hebdomadaire glissant sur 16 semaines** | **-$20,000 d'insuffisance de trésorerie** ($10K - $30K) | **+$50,000 de redressement** (-$20K + $70K) | **Signale l'écart de $20,000 de la semaine 5 avec cinq semaines d'avance**, vous laissant le temps d'ajuster les conditions de paiement ou d'organiser un financement à court terme. |
 
 ---
 
-## Normes de trésorerie derrière la prévision glissante de trésorerie par la méthode directe
+## Comment le modèle fonctionne en coulisses (construit sur les normes de trésorerie)
 
-Les équipes de trésorerie d'entreprise s'appuient sur la **prévision glissante de flux de trésorerie à court terme par la méthode directe** parce que les comptes de résultat en exercice mesurent la rentabilité plutôt que la solvabilité de trésorerie. Les entreprises de produits en forte croissance affichent fréquemment de solides marges comptables tout en manquant de trésorerie opérationnelle en raison du calendrier des prépaiements de stocks.
+Pas besoin d'être directeur financier d'entreprise pour utiliser une logique professionnelle de prévision de trésorerie. Ce classeur automatise la **prévision de flux de trésorerie glissante par la méthode directe** — la norme pratique recommandée par l'[AICPA](https://www.aicpa-cima.com) et l'[Association for Financial Professionals (AFP)](https://www.afponline.org) — en trois étapes simples et transparentes :
 
-La méthode directe contourne les ajustements de la comptabilité d'exercice et mappe **100% des encaissements bruts et des décaissements bruts attendus** vers des fenêtres hebdomadaires spécifiques :
+### 1. Déduplication automatique PO-vers-facture (ne jamais compter deux fois la trésorerie)
+Le plus gros casse-tête des feuilles de calcul de flux de trésorerie manuelles est le double comptage : vous saisissez aujourd'hui un bon de commande ouvert, et lorsque le fournisseur envoie la facture formelle le mois suivant, celle-ci est comptée deux fois.
+- **Comment ce classeur le résout :** il combine vos AR/AP facturés avec vos commandes clients et bons de commande non facturés. Dès qu'un PO ou un SO devient une facture officielle, un simple indicateur de statut supprime automatiquement la ligne de commande ouverte — chaque dollar est ainsi compté exactement une fois.
 
-| Méthode de reporting traditionnelle | Limitation structurelle dans les opérations | Comment le modèle par la méthode directe sur 16 semaines la résout |
+### 2. Cartographie automatique des dates en semaines (aucun calcul calendaire manuel)
+Au lieu de faire glisser des formules d'une colonne calendaire à l'autre à chaque retard d'expédition, vous saisissez simplement la **date opérationnelle** et la **condition de paiement**. La feuille de calcul place automatiquement chaque acompte et paiement de solde dans la semaine adéquate :
+
+| Date opérationnelle saisie | Condition de paiement | Emplacement automatique de la trésorerie |
 | --- | --- | --- |
-| **Estimation de trésorerie indirecte via le compte de résultat** | Confond le résultat net comptable avec les fonds bancaires liquides ; masque les pics de fonds de roulement de milieu de mois | Mappe **les encaissements et virements de décaissement datés réels** semaine par semaine |
-| **Vérification quotidienne du solde bancaire** | Purement rétrospective ; montre la trésorerie réglée en ignorant plus de $100K de virements de PO engagés à venir | Projette **des soldes de trésorerie courants prospectifs** sur les 16 semaines consécutives à venir |
-| **Rapports mensuels de balance âgée AR / AP** | Exclut les bons de commande non facturés et les jalons clients avant expédition | Intègre **les engagements de commandes pré-facture** aux créances et dettes facturées |
+| **Date d'expédition client estimée** | *Solde dû avant l'expédition* | **Entrée de trésorerie** mappée sur la semaine précédant immédiatement l'expédition |
+| **Arrivée estimée des marchandises (ETA)** | *Solde dû à la livraison / à l'arrivée* | **Sortie de trésorerie** mappée sur la semaine d'arrivée estimée au port/entrepôt |
+| **Date de facturation client** | *Net 30 jours* | **Entrée de trésorerie** mappée 4 semaines après la date de facture |
 
-**Référentiels faisant autorité en trésorerie et gestion de trésorerie cités :**
+### 3. Pourquoi 16 semaines surpassent les modèles de flux de trésorerie standard sur 13 semaines
+Une prévision de trésorerie d'entreprise standard sur 13 semaines (90 jours) s'arrête en plein milieu d'un cycle typique de produit physique (par ex. 60 jours de production + 30 jours de fret maritime + recouvrement client Net 30). Étendre la vue glissante à **16 semaines (112 jours)** couvre l'intégralité de votre cycle de conversion de trésorerie :
+- **Semaines 1–8 (fenêtre d'action) :** vue à forte confiance pilotée par les factures confirmées, les calendriers d'expédition verrouillés et la production en cours. Utilisez-la pour planifier les virements et sécuriser la paie.
+- **Semaines 9–16 (fenêtre de décision) :** vue prospective pilotée par les PO ouverts et les commandes en cours. Utilisez-la pour vérifier si vous pouvez financer sans risque un nouvel achat de stock avant de signer le contrat.
 
-* [AICPA : Prévision de flux de trésorerie par la méthode directe et gestion du fonds de roulement](https://www.aicpa-cima.com)
-* [Association for Financial Professionals (AFP) : normes de trésorerie à court terme et de prévision glissante de trésorerie](https://www.afponline.org)
+### 4. Alertes intégrées de tampon de sécurité
+Chaque semaine calcule votre position de trésorerie courante par rapport à votre **seuil de trésorerie minimale de sécurité** personnel :
+
+```text
+Ending Cash (Week) = Opening Cash + Expected Cash Inflows - Expected Cash Outflows
+Safety Cushion     = Ending Cash - Minimum Safe Cash Threshold
+```
+
+Dès que votre trésorerie projetée passe sous votre ligne de sécurité, le tableau de bord met immédiatement en évidence la semaine exacte — vous pouvez alors filtrer pour identifier le PO précis ou la facture client retardée à l'origine de la tension.
 
 ---
 
-## Fonctionnement de l'horizon glissant sur 16 semaines et du mappage des dates en décalages
+## À qui s'adresse ce modèle
 
-L'horizon de prévision de 16 semaines glisse vers l'avant semaine après semaine. Chaque commande ouverte ou facture est affectée à une semaine de trésorerie future spécifique en combinant sa **date de jalon opérationnel** avec sa **condition de paiement contractuelle** :
+Conçu pour les opérateurs de terrain et les équipes en croissance qui souhaitent un **contrôle fiable de la trésorerie hebdomadaire dans Excel** sans engager de consultant ni acheter de logiciel d'entreprise :
 
-| Entrée de jalon opérationnel | Condition de paiement contractuelle | Événement de flux de trésorerie hebdomadaire dérivé dans le modèle |
+| Votre rôle | Comment ce modèle vous aide dès aujourd'hui |
+| --- | --- |
+| **Fondateurs et chefs d'entreprise** *(commerce de gros, import/export, e-commerce)* | Cessez de deviner à partir de votre solde bancaire. Obtenez un tableau de bord clair et prospectif de votre runway de trésorerie pendant les constitutions de stock intensives. |
+| **Responsables des opérations, de la chaîne d'approvisionnement et des achats** *(suivi des PO et des prépaiements)* | Testez l'impact de trésorerie exact d'un gros PO d'usine, d'une répartition fournisseur 30/70 contre 50/50 ou d'un retard d'expédition de 2 semaines avant de vous engager. |
+| **Responsables financiers et comptables solitaires** *(prévision de trésorerie sur 13 / 16 semaines)* | Réduisez la préparation du tableau du vendredi de 2 heures à 5 minutes — et produisez un rapport de trésorerie hebdomadaire clair, prêt pour la direction. |
+| **CFO à temps partagé et conseillers** *(cellules de crise de trésorerie client et rapports aux prêteurs)* | Déployez une prévision de trésorerie hebdomadaire standardisée et facile à expliquer pour des clients PME gérant un fonds de roulement tendu ou des covenants bancaires. |
+
+---
+
+## Les points de douleur résolus d'un coup d'œil
+
+| Problème courant de flux de trésorerie | Solution intégrée au classeur |
+| --- | --- |
+| **PO non facturés absents des rapports comptables** | **Tableau unique des engagements :** suivez les AR facturés, les AP facturés, les commandes clients non facturées et les bons de commande ouverts dans une seule feuille claire. |
+| **Double comptage accidentel d'un PO et de sa facture** | **Indicateur de déduplication intégré :** exclut les PO/SO ouverts dès leur conversion en factures formelles pour garder des totaux exacts. |
+| **Découverts surprises en milieu de mois** | **Alertes de tampon de sécurité personnalisables :** définissez votre solde bancaire minimal de sécurité et recevez des avertissements visuels automatiques 6–12 semaines avant toute baisse. |
+| **Dates d'expédition qui glissent chaque semaine** | **Cartographie dynamique des décalages de dates :** modifiez un ETA ou une date d'expédition, et toute la prévision de trésorerie sur 16 semaines se recalcule instantanément. |
+| **Vérifications lentes « Pouvons-nous payer ce PO ? »** | **Bac à sable de trésorerie pré-décision :** saisissez un PO proposé ou une affaire en gros pour voir immédiatement si elle créera une crise de trésorerie plus tard. |
+
+---
+
+## Avant / après : un impact concret
+
+**Profil utilisateur typique :** un importateur ou grossiste de biens de consommation réalisant $2M–$10M, jonglant avec les acomptes clients, les prépaiements fournisseurs à l'étranger et un service finance/opérations réduit à une seule personne.
+
+| Routine de trésorerie hebdomadaire | Feuilles de calcul manuelles et déconnectées (avant) | Classeur de prévision de trésorerie glissante sur 16 semaines (après) |
 | --- | --- | --- |
-| **Date d'expédition client estimée** | *Solde dû avant l'expédition* | **Entrée de trésorerie (encaissement)** mappée sur la semaine précédant immédiatement l'expédition estimée |
-| **Date d'arrivée des marchandises estimée (ETA)** | *Solde dû à la livraison / à l'arrivée* | **Sortie de trésorerie (virement fournisseur)** mappée sur la semaine d'arrivée estimée entrepôt/port |
-| **Date d'émission de la facture client** | *Condition de crédit Net 30 jours* | **Entrée de trésorerie (encaissement)** mappée 4 semaines après la date de facture |
-
-**Pourquoi la précision de la prévision se scinde entre l'horizon proche (semaines 1–8) et l'horizon lointain (semaines 9–16) :**
-
-* **Semaines 1–8 (fenêtre d'exécution à haute confiance) :** pilotée par les factures confirmées, les calendriers de navires verrouillés et les bons de commande actifs déjà en production. Utilisée pour la planification stricte des paiements, les approbations de virements et les décisions de tirage de ligne de crédit.
-* **Semaines 9–16 (fenêtre de planification stratégique et d'approvisionnement) :** pilotée par les délais de production estimés et les commandes clients en pipeline. Utilisée pour tester si de nouveaux PO fournisseurs peuvent être financés par la trésorerie interne avant la signature des contrats.
+| **Où résident les données** | Dispersées dans les feuilles de commandes CRM, les tableaux de suivi des PO d'approvisionnement et les exports AR/AP de QuickBooks | **Un seul classeur Excel unifié** couvrant AR, AP, SO ouverts et PO ouverts |
+| **Temps de mise à jour hebdomadaire** | ~2 heures de VLOOKUP manuels et de vérifications de dates chaque vendredi | **Moins de 5 minutes par semaine** — mettez simplement à jour la trésorerie d'ouverture et les ETA décalés |
+| **Visibilité pré-facture** | Aveugle aux prépaiements fournisseurs jusqu'à l'arrivée des factures | **Suivi complet des jalons** pour les acomptes, les soldes avant expédition et les virements à l'arrivée |
+| **Délai d'alerte d'insuffisance** | Découverte 24–48 heures avant l'échéance du virement | **Signalée 6–12 semaines à l'avance**, avec le temps de négocier ou de planifier |
 
 ---
 
-## Tutoriel de démarrage rapide : construire votre prévision glissante de trésorerie sur 16 semaines en 7 étapes
+## Démarrage rapide : créez votre première prévision sur 16 semaines en 5 étapes
 
-Suivez ce workflow étape par étape pour faire passer votre équipe financière et opérationnelle des vérifications réactives du solde bancaire à une gestion proactive de la liquidité sur 16 semaines :
-
-1. **Testez les scénarios d'engagements dans la démo interactive du navigateur**
-Ouvrez le [simulateur web de flux de trésorerie glissant sur 16 semaines](https://hyvoid.github.io/rolling-cashflow-forecast/) pour explorer comment les PO ouverts, les acomptes clients et les retards d'expédition décalent les soldes de trésorerie hebdomadaires en temps réel.
-2. **Configurez le solde de trésorerie d'ouverture et la zone de sécurité de trésorerie minimale**
-Saisissez votre solde bancaire opérationnel actuel, définissez votre date de prévision de départ (lundi) et fixez le **seuil de trésorerie minimale de sécurité** de votre entreprise (par exemple, $25,000 ou 1 mois de masse salariale/charges fixes).
-3. **Consignez les comptes clients (AR) et comptes fournisseurs (AP) facturés**
-Saisissez les factures clients en attente et les factures fournisseurs avec leurs dates d'échéance contractuelles pour établir votre chronologie de trésorerie de base post-facture.
-4. **Saisissez les commandes clients (SO) non facturées et les bons de commande (PO) ouverts**
-Enregistrez les commandes clients confirmées et les PO fournisseurs actifs avec les pourcentages d'acompte, les pourcentages de solde, les dates d'expédition/arrivée estimées et les conditions de paiement.
-5. **Exécutez le dédoublonnage automatisé PO-vers-facture**
-Marquez ou liez les bons de commande déjà facturés par les fournisseurs afin que le moteur de dédoublonnage les exclue des engagements ouverts et empêche tout double comptage.
-6. **Inspectez les alertes de franchissement de seuil hebdomadaires et diagnostiquez les points bas de trésorerie**
-Parcourez la chronologie de trésorerie sur 16 semaines pour repérer toute semaine passant sous votre zone de sécurité minimale, puis filtrez la table des engagements par le numéro de cette semaine pour identifier le PO fournisseur exact ou l'encaissement client retardé qui provoque l'écart.
-7. **Standardisez votre revue de trésorerie hebdomadaire avec le classeur Excel réutilisable**
-Une fois la logique testée dans l'aperçu web à session unique, **[téléchargez le modèle Excel complet et réutilisable de prévision glissante de trésorerie sur 16 semaines](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)** pour enregistrer les données continues de votre entreprise, personnaliser le suivi des contreparties et exécuter votre revue de liquidité hebdomadaire de 5 minutes hors ligne dans Microsoft Excel.
-
-*Avertissement : ce classeur est un modèle de planification de trésorerie opérationnelle et d'aide à la décision. Il complète — sans les remplacer — les logiciels comptables GAAP/IFRS formels, les états financiers audités et les conseils autorisés en trésorerie ou en financement.*
+1. **Téléchargez le fichier Excel gratuit**
+   Récupérez le classeur `.xlsx` non verrouillé via la **[page de téléchargement Gratuit / Payez ce que vous voulez](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)** (ou testez d'abord la logique dans la [démo navigateur](https://hyvoid.github.io/rolling-cashflow-forecast/)).
+2. **Définissez votre solde de départ et votre tampon de sécurité**
+   Saisissez votre solde bancaire actuel, votre date de départ (un lundi) et votre **seuil de trésorerie minimale de sécurité** (par ex. $25,000 ou un mois de paie/loyer).
+3. **Collez vos AR et AP ouverts**
+   Ajoutez vos factures clients impayées et vos factures fournisseurs avec leurs dates d'échéance pour établir votre chronologie de trésorerie de référence.
+4. **Saisissez les commandes clients ouvertes et les PO fournisseurs**
+   Saisissez vos commandes actives non facturées avec le % d'acompte, le % de solde, les dates d'expédition/arrivée estimées et les conditions de paiement. Marquez les commandes déjà facturées pour que le moteur de déduplication les ignore.
+5. **Examinez les alertes et effectuez un point hebdomadaire de 5 minutes**
+   Vérifiez sur le tableau de bord 16 semaines les semaines signalées en rouge, repérez la commande exacte à l'origine de la baisse et prenez vos décisions plusieurs semaines à l'avance.
 
 ---
 
-## Télécharger le modèle Excel complet
+## Obtenez le classeur Excel complet (gratuit / payez ce que vous voulez)
 
-Prêt à éliminer les pénuries surprises aux dates de paiement et à unifier vos AR, AP et engagements de commandes ouverts dans une chronologie glissante unique ?
+Prêt à remplacer vos feuilles de calcul désordonnées par une routine de trésorerie hebdomadaire de 5 minutes qui vous garde une longueur d'avance sur chaque virement fournisseur ?
 
-👉 **[Obtenir le classeur Excel complet de prévision glissante de trésorerie sur 16 semaines](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+👉 **[Télécharger le modèle Excel complet de prévision de trésorerie glissante sur 16 semaines (gratuit / PWYW) →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+
+*Aucun abonnement. Aucune macro. Fonctionne hors ligne dans Microsoft Excel — à vous de le garder et de le réutiliser chaque semaine.*
 
 ---
 
-## Périmètre technique et limites opérationnelles
+## Périmètre technique et limites honnêtes
 
-* **Dépendance à la fraîcheur des données :** la précision de la prévision repose sur des estimations opérationnelles à jour ; des PO fournisseurs non consignés ou des dates d'arrivée de fret périmées sous-estimeront ou désaligneront les sorties de trésorerie hebdomadaires.
-* **Cadence de maintenance glissante hebdomadaire :** conçu pour une actualisation hebdomadaire de 5 minutes (mise à jour de la trésorerie d'ouverture, avancement de la date de départ et ajustement des ETA d'expédition décalées).
-* **Couche d'aide à la décision (pas un grand livre comptable) :** conçu pour la planification prospective de la liquidité ; ne remplace pas les systèmes ERP, les logiciels de comptabilité en partie double ni les registres fiscaux statutaires.
-* **Mappage déterministe des dates :** modélise chaque tranche d'engagement sur une date cible et un montant spécifiques ; les décotes probabilistes pour paiements tardifs ou les tests de stress d'annulation de commandes nécessitent des dépassements manuels de dates/montants.
-* **Variance de l'horizon lointain (semaines 9–16) :** les semaines 1–8 reflètent des engagements quasi verrouillés, tandis que les semaines 9–16 reflètent des estimations opérationnelles soumises aux variations des délais de la chaîne d'approvisionnement.
-* **Architecture à devise de base unique :** les PO fournisseurs multidevises (par exemple, USD vs. EUR/CNY) doivent être saisis au taux de change budgété ou couvert à terme dans la devise de base.
-* **Échelle opérationnelle recommandée :** optimisé pour les PME gérant activement **5 à 50 commandes/PO ouverts simultanés** par cycle glissant dans Microsoft Excel.
+Nous pensons que les outils pratiques fonctionnent mieux lorsque vous savez exactement ce pour quoi ils sont conçus — et ce pour quoi ils ne le sont pas :
+
+- **Outil d'aide à la décision, pas logiciel comptable :** conçu pour la planification prospective de la trésorerie hebdomadaire ; il complète (sans les remplacer) QuickBooks/Xero, les états financiers formels GAAP/IFRS ou les conseils financiers agréés.
+- **Conçu pour une maintenance hebdomadaire rapide :** la précision de la prévision dépend de la mise à jour de votre trésorerie d'ouverture, des nouveaux PO et des ETA d'expédition décalés (environ 5 minutes une fois par semaine).
+- **Modélisation exacte des dates :** associe chaque tranche de paiement à une date précise attendue ; si vous souhaitez tester le retard des paiements clients, décalez simplement la date prévue de 1 à 2 semaines.
+- **Échelle idéale :** optimisé pour les petites et moyennes entreprises gérant **5 à 50 commandes/PO ouverts simultanément** par cycle glissant dans une seule devise de base (saisissez les PO en devises étrangères à votre taux de change budgété ou couvert).
+
+---
+
+## Questions, retours et mises à jour du produit
+
+Une question sur l'adaptation de ce modèle à votre flux de travail, ou une idée de nouvelle fonctionnalité ? Rejoignez la conversation sur GitHub :
+
+- **Questions et adaptation au flux de travail :** [Posez une question sur la déduplication PO/SO, les jalons de paiement, la cartographie AR/AP ou les alertes de tampon de trésorerie](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Idées et améliorations :** [Proposez de nouveaux types d'événements de trésorerie, des tests de résistance ou de nouveaux tableaux de bord](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Signaler un bug :** [Soumettez un ticket via le formulaire de rapport de bug](https://github.com/HyVoid/rolling-cashflow-forecast/issues/new?template=bug-report.yml)
+- **Mises à jour du produit :** [Suivez les améliorations du modèle et les notes de version](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Rappel de confidentialité : ne publiez jamais de vrais relevés bancaires, de noms de clients/fournisseurs, de numéros de compte ou de données de trésorerie confidentielles. Utilisez des montants et des dates fictifs lorsque vous partagez des exemples, et précisez si votre question concerne le classeur Excel, la démo navigateur ou l'aperçu Google Sheets.*
+
+---
+
+## Découvrez d'autres boîtes à outils décisionnelles prêtes à l'emploi
+
+Ce modèle gratuit de prévision de trésorerie sur 16 semaines fait partie de la **Theseus Workshop Business Decision Toolbox** — une collection de classeurs Microsoft Excel clés en main conçus pour aider les opérateurs à résoudre de vraies décisions de prix, de coûts, de rentabilité et de flux de trésorerie sans partir d'une feuille de calcul vide.
+
+### Stocks, commerce de gros et commerce international
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Quels prix de gros et quels segments de clients préservent réellement la marge une fois le fret, les droits, les conditions de paiement et le change entièrement intégrés ?* Calculez les coûts rendus par SKU, le coût de service et les cascades de prix de marge nette.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *Quelle est la vraie marge nette de chaque SKU une fois les coûts rendus réels et les déductions des distributeurs pris en compte ?* Réconciliez les coûts rendus estimés des PO avec le fret, les droits, le change et les déductions sur versements des distributeurs réels.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Quels flux commerciaux sont réellement rentables après les effets de change ?* Mesurez la rentabilité des échanges multidevises à travers les opérations transfrontalières.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Quelles expéditions sont réellement rentables après tous les coûts, frais et conversions de devises ?* Réconciliez les recettes, le COGS, les frais bancaires et les coûts de conteneur sur des transactions en devises mixtes.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Quels conteneurs et quels clients sont réellement rentables à travers les opérations douanières et de flotte ?* Consolidez les données de dédouanement et d'exécution de la flotte en une seule vue de rentabilité par conteneur.
+
+### E-commerce et opérations de vente au détail
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Quels engagements opérationnels créeront un problème de trésorerie au cours des douze prochaines semaines ?* Connectez les ventes Shopify, les transactions bancaires, les dépenses publicitaires et les achats de stock dans un seul cadre de flux de trésorerie.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Chaque boutique Shopify est-elle réellement rentable une fois les coûts réels par SKU, les dépenses partagées et les frais bancaires réconciliés ?* Transformez les exports multi-boutiques et les relevés bancaires en un compte de résultat mensuel fiable.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Quelles commandes sont réellement rentables après tous les coûts cachés et où l'argent s'écoule-t-il ?* Réconciliez les versements, l'expédition, les frais de paiement et les commissions des marketplaces sur tous les canaux.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *Qu'a réellement changé dans l'activité cette période, et quels produits ou mots-clés l'ont piloté ?* Transformez les exports SQP d'Amazon Seller Central et de Sellerboard en revues d'affaires pour la direction.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Des informations suffisamment significatives ont-elles changé pour justifier un ajustement de prix ?* Gouvernez les recommandations de prix via des garde-fous qui évitent une volatilité inutile des recettes.
+
+### Fabrication, calcul du coût des commandes et opérations de service
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Quels produits sont réellement rentables une fois tous les coûts de fabrication répartis ?* Répartissez la main-d'œuvre d'usine, les services publics, les frais généraux et les matières sur chaque SKU.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *Quel prix facturer pour une commande d'étiquettes personnalisées à chaque palier de quantité ?* Modélisez les coûts au pouce carré du support, les frais de configuration et les seuils de remise par palier de quantité.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Quels projets et quels clients d'entrepreneurs sont réellement rentables après tous les coûts de chantier ?* Reliez l'estimation des prospects, l'exécution des travaux et le suivi des coûts réels dans un seul classeur.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Ce projet de construction atteindra-t-il sa marge cible une fois la logistique de chantier, les déchets et les variations des tarifs d'artisans inclus ?* Séparez les quantités physiques des tarifs d'artisans volatils et répercutez les marges dans les devis clients.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Le magasin est-il réellement rentable après tous les coûts d'ingrédients, de main-d'œuvre et d'exploitation ?* Reliez le calcul du coût des recettes, les ventes, la consommation de stock et les dépenses d'exploitation.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Quelles réservations de voyages génèrent réellement un bénéfice net et un flux de trésorerie positif ?* Suivez les coûts par réservation, les marges brutes, le règlement AR/AP et les flux de trésorerie multidevises.
+
+### Finance centrale, budgétisation et opérations multi-entités
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *À quoi ressembleront nos états financiers selon différents scénarios d'exploitation et de financement ?* Reliez recettes, dépenses, fonds de roulement et dette dans un modèle intégré à trois états.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Pouvons-nous assumer les embauches, le marketing et les engagements fournisseurs de cette semaine sans manquer de trésorerie ?* Suivez le rythme de consommation hebdomadaire, les écarts de cascade MRR/ARR, la rétention et la paie.
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — *Notre plan de croissance manquera-t-il de trésorerie avant que la monétisation des cohortes ne suive ?* Prévoyez la consommation de trésorerie sur plusieurs années, le runway, l'économie unitaire et la dilution lors des levées de fonds.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Les coûts partagés sont-ils répartis équitablement entre les entités ?* Distribuez les factures fournisseurs entre les entités juridiques et les actifs d'exploitation selon des règles de répartition transparentes.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *Quelle part de la marge de chaque établissement est réelle par rapport à celle issue de la répartition des coûts du siège ?* Répartissez les dépenses partagées entre les unités d'exploitation tout en réconciliant avec les totaux de l'entreprise.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Où la trésorerie personnelle et professionnelle est-elle mélangée ou mal répartie ?* Séparez les flux de trésorerie personnels et professionnels en pistes budgétaires suivies indépendamment.
+
+### Immobilier, prêts et pools d'investissement
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Cette acquisition immobilière crée-t-elle de la valeur nette après les hypothèses de rénovation et d'exploitation ?* Évaluez les rendements de l'immobilier collectif selon les scénarios de financement de rénovation et d'exploitation.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *Quelle est la valeur d'un bien selon différentes méthodes d'évaluation ?* Calculez la valeur du bien selon plusieurs méthodes avec modélisation fiscale et des dépenses d'investissement (CapEx).
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *À quel prix maximal du terrain ce projet de développement devient-il finançable ?* Filtrez les comparables fonciers, estimez les coûts de construction et calculez les seuils de bénéfice sur coût.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *Quelle structure de financement est soutenable selon différents scénarios d'emprunteur et de garantie ?* Comparez les scénarios de prêt à l'aide d'hypothèses de financement ajustées au risque.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *Combien est réellement dû à chaque participant selon la date de son entrée et la valeur actuelle du pool ?* Suivez en continu la propriété du pool d'investissement grâce à une comptabilité en parts basée sur la valeur liquidative (NAV).
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *Combien est réellement dû aujourd'hui après des années de virements et d'intérêts courus ?* Réconciliez les transferts de fonds à long terme et les intérêts courus en un solde actuel clair.
 
 ---
 
 ## À propos de Theseus Workshop
 
-Nous construisons des modèles financiers et opérationnels Microsoft Excel pratiques et prêts pour l'audit pour les entreprises de négoce, de fabrication et pilotées par les opérateurs qui ont besoin d'un contrôle de trésorerie et comptable institutionnel dans des feuilles de calcul standard.
+Nous construisons des boîtes à outils décisionnelles Microsoft Excel pratiques et clés en main pour les chefs d'entreprise, les opérateurs et les équipes financières réduites qui souhaitent une clarté de niveau professionnel sans les prix des logiciels d'entreprise ni des configurations complexes.
 
-Chaque classeur utilise des formules Excel natives transparentes sans aucune macro boîte noire, donnant aux équipes financières et opérationnelles une visibilité complète sur chaque calcul de trésorerie hebdomadaire.
+Chaque classeur utilise des **formules Excel natives 100% transparentes, sans aucune macro boîte noire** — vous obtenez ainsi des réponses rapidement, personnalisez librement et prenez des décisions en toute confiance dès le premier jour.
 
-Vous résolvez des problèmes complexes de fonds de roulement, d'approvisionnement en stocks ou d'allocation de capital dans des feuilles de calcul ? **[Explorez notre collection complète de modèles Excel financiers et opérationnels chez Theseus Workshop →](https://www.theseusworkshop.com)**
+Vous cherchez d'autres boîtes à outils Excel prêtes à l'emploi pour les prix, les coûts, la rentabilité ou la trésorerie ? **[Découvrez toute la collection Theseus Workshop →](https://www.theseusworkshop.com)**
 
 ---
 
 ## Licence
 
 Distribué sous la [licence open source Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-
