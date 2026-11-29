@@ -1,0 +1,6 @@
+{
+  "name": "16-Week Rolling Cash Flow Forecast",
+  "description": "Operational 16-week rolling cash flow forecast and liquidity risk planning model integrating QuickBooks Online A/R & A/P with SOS Inventory sales and purchase orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
