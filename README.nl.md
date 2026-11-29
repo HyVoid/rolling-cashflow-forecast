@@ -1,291 +1,267 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
 # Excel-sjabloon voor een 16-weekse doorlopende kasstroomprognose: liquiditeitsplanner volgens de directe methode, tracker van PO-verbintenissen & werkkapitaalmodel
+<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
+
 
 <div align="center">
 
-![License](https://img.shields.io/badge/license-Apache%202.0-blue)
+![Price](https://img.shields.io/badge/price-Free%20%2F%20Pay%20What%20You%20Want-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Microsoft%20Excel-217346)
-![Focus](https://img.shields.io/badge/focus-Working%20Capital%20%26%20Treasury-orange)
+![Formulas](https://img.shields.io/badge/macros-None%20%28100%25%20Native%20Excel%29-blue)
+![Focus](https://img.shields.io/badge/focus-Working%20Capital%20%26%20Cash%20Flow-orange)
+![License](https://img.shields.io/badge/license-Apache%202.0-lightgrey)
 
-**Een spreadsheet voor een 16-weekse doorlopende kasstroomprognose volgens de directe methode, gebouwd in Microsoft Excel voor groothandel-, import/export-, e-commercevoorraad- en productiebedrijven die openstaande inkooporders (PO's), leveranciersvooruitbetalingen, klantdeposito's en kortetermijnwerkkapitaal beheren.**
+**Signaleer kastekorten 6–12 weken voordat ze optreden—zonder een complex model vanaf nul te bouwen.**
 
-[Bekijk de demo van de interactieve simulator voor de 16-weekse doorlopende kasstroom](https://hyvoid.github.io/rolling-cashflow-forecast/) ·
+Een direct bruikbare spreadsheet voor een 16-weekse doorlopende kasstroomprognose volgens de directe methode, gebouwd in Microsoft Excel voor teams in de groothandel, import/export, e-commercevoorraad en productie die openstaande inkooporders (PO's), leveranciersdeposito's, klantvooruitbetalingen en krap werkkapitaal beheren.
 
-[Download het volledige Excel-werkboek voor de 16-weekse doorlopende kasstroomprognose](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)
+**[Download het volledige Excel-werkboek — Gratis / Betaal wat je wilt →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+
+[Probeer de interactieve browserdemo](https://hyvoid.github.io/rolling-cashflow-forecast/) · [Bekijk een voorbeeld van de spreadsheet in Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
 </div>
 
-Het **16-Week Rolling Cash Flow Forecast Workbook** is een geautomatiseerde **Microsoft Excel-planner voor kortetermijnliquiditeit** en een **kas-tracker voor open verbintenissen**. Het gaat verder dan standaard **13-weekse kasstroommodellen** door de volledige levertijden van 110 dagen voor voorraad en productie te dekken, en consolideert **debiteuren (AR)**, **crediteuren (AP)**, **niet-gefactureerde verkooporders (SO)** en **toegezegde inkooporders (PO)** in één wekelijkse kas-tijdlijn — met signalering van werkkapitaaltekorten en doorbraken van de minimale cashbuffer weken vóór de vervaldatums van betalingen.
+---
+
+## Waarom dit sjabloon gebruiken? (Direct inzicht in 5 minuten)
+
+Als je de kas beheert van een voorraad-, groothandels-, productie- of e-commercebedrijf heb je geen duur ERP-systeem nodig—je hebt alleen een duidelijk antwoord nodig op één vraag voordat je je volgende inkooporder tekent: **"Hebben we over zes weken nog genoeg geld op de rekening?"**
+
+Het **16-Week Rolling Cash Flow Forecast Workbook** geeft je inzicht in je kas op ondernemingsniveau in een eenvoudig Microsoft Excel-bestand dat je vandaag nog kunt gebruiken. Het gaat verder dan standaard **13-weekse kasstroommodellen** en dekt volledige productie- en verzendcycli van 110 dagen. Het brengt **debiteuren (AR)**, **crediteuren (AP)**, **niet-gefactureerde verkooporders (SO)** en **openstaande inkooporders (PO)** samen in één geautomatiseerde wekelijkse tijdlijn—en signaleert overschrijdingen van je kasbuffer weken voordat overboekingen moeten worden gedaan.
+
+- **Direct uit de doos te gebruiken:** Een kant-en-klaar dashboard, een geautomatiseerde wekelijkse doorlopende tijdlijn en directe waarschuwingen bij rode vlaggen. Voer alleen je banksaldo en openstaande orders in.
+- **Geen macro's, geen zwarte dozen:** Gebouwd met 100% transparante, native Microsoft Excel-formules, zodat je elk getal kunt controleren, vertrouwen en uitleggen aan je baas, partners of kredietverstrekker.
+- **Gratis (betaal wat je wilt):** Download het volledige, vrijgegeven Excel-werkboek voor $0—of draag bij wat het voor jouw workflow waard is.
 
 ---
 
-## Visuele preview: 16-weekse kas-tijdlijn & drempelwaarschuwingsdashboard
+### Probeer het voordat je downloadt
 
-<img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
+- **Interactieve websimulator:** Test in je browser hoe leveranciersdeposito's, verzendvertragingen en betaalvoorwaarden je wekelijkse kassaldo beïnvloeden: **[Start de interactieve demo van de 16-weekse kasstroomprognose](https://hyvoid.github.io/rolling-cashflow-forecast/)**
+- **Live voorbeeld van de spreadsheet:** Bekijk de tabbladen, de opmaak en de structuur voordat je het bestand downloadt: **[Bekijk het spreadsheetvoorbeeld in Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-> Test de wekelijkse verbintenismapping en de drempelwaarschuwingen voor liquiditeit in je browser: [Interactieve demo van de 16-weekse kasstroomprognose volgens de directe methode](https://hyvoid.github.io/rolling-cashflow-forecast/)
+> **Compatibiliteitsopmerking:** Het voorbeeld in Google Sheets is bedoeld voor een snelle visuele controle en kan af en toe `#NAME?`-waarschuwingen tonen als gevolg van Excel-specifieke formules. Download het `.xlsx`-bestand en open het in Microsoft Excel voor de volledige geautomatiseerde werking.
 
 ---
 
-## Waarom accrual-boekhouding geen kortetermijnkastekorten voorkomt
+## Het probleem: waarom winstgevende bedrijven toch door hun kas heen raken
 
-Winstgevende groothandel-, productie- en fysieke productbedrijven ondervinden routinematig acute liquiditeitsproblemen tijdens groeifasen. Deze kastekorten ontstaan doordat **klantdeposito's**, **mijlpalenfacturering over de voortgang**, **contractuele leveranciersvooruitbetalingen** en **gestaffelde Net 30/60/90-betaalvoorwaarden** weken vóór het moment plaatsvinden waarop een boekhoudkundige factuur ooit op de algemene grootboek wordt geboekt.
+Snelgroeiende productbedrijven worden voortdurend getroffen door kastekorten—zelfs wanneer hun P&L er gezond uitziet. Waarom? Omdat je boekhoudsoftware (QuickBooks, Xero, enz.) kas pas **na** het aanmaken van een factuur of leveranciersrekening registreert.
 
-**De reactieve workflow rond banksaldo & AR/AP (hoog risico op wanbetaling):**
+In fysieke toeleveringsketens wordt kas **weken voordat er ooit een factuur bestaat** al toegezegd—via fabrieksdeposito's, saldi vóór verzending, vrachtrekeningen en klantvoorwaarden van Net 30/60/90.
+
+**De oude manier: je banksaldo en verouderingsrapporten controleren (te laat om te reageren)**
 
 ```text
-Supplier wire due date arrives
--> Finance checks current bank balance and billed AP aging
--> Unbilled PO prepayments and freight commitments overlooked
--> Working capital shortfall discovered 48 hours before wire deadline
-
+Supplier wire is due this Friday
+-> You check your bank balance and AP aging report
+-> Unbilled PO deposits and incoming freight wires were never on the report
+-> Cash shortfall discovered 48 hours before payment deadline
 ```
 
-**De proactieve 16-weekse workflow voor verbintenissenprognoses (controle vóór de beslissing):**
+**De betere manier: 16-weekse verbintenissenprognose (sturen voordat je je vastlegt)**
 
 ```text
-New customer order or supplier Purchase Order (PO) proposed
--> Prepayment and balance milestones logged once in the commitment ledger
--> 16-week rolling cash flow timeline updates automatically
--> Liquidity gap and minimum buffer breach flagged 6–12 weeks in advance
-
+New customer order or supplier Purchase Order (PO) comes in
+-> You log the deposit and balance dates once in the tracker
+-> The 16-week cash timeline updates automatically
+-> Any cash dip below your safety buffer is flagged 6–12 weeks early
 ```
 
-Financiële managers, controllers en operationele leidinggevenden hebben zicht op liquiditeit nodig vóórdat beslissingen vallen. Voordat een leveranciersinkooporder wordt ondertekend of Net 60-voorwaarden aan een groothandelafnemer worden verleend, moeten operators verifiëren dat het wekelijkse cash-dal boven de minimale operationele kasreserve van het bedrijf blijft.
+Voordat je een grote fabrieks-PO goedkeurt of Net 60-voorwaarden aan een groothandelafnemer aanbiedt, kun je de exacte impact op je banksaldo testen—en met duidelijke cijfers in plaats van gissingen naar elke wekelijkse vergadering gaan.
 
 ---
 
-## De bedrijfslogica & methodologie: verbintenissenprognoses volgens de directe methode
+## Een concreet voorbeeld: de kastekort van $20,000 die schuilgaat in een "winstgevende" maand
 
-Dit werkboek lost het **probleem van werkkapitaalblindheid vóór facturatie** op door **doorlopende kasstroomprognoses volgens de directe methode** te combineren met **ontdubbeling van verbintenissen van order tot factuur**.
+Stel dat je begint met **$10,000 op de bank**. Je wint een **klantenverkooporder van $100,000** en plaatst een daaraan gekoppelde **leveranciersinkooporder van $50,000**:
 
-### Het commerciële probleem: de timingkloof tussen accrual en kas in fysieke toeleveringsketens
+- **Week 5 (kasuitstroom):** Je bent de leverancier een **saldo van $30,000** verschuldigd (60%) bij aankomst van de goederen.
+- **Week 6 (kasinstroom):** Je klant betaalt zijn **saldo van $70,000** (70%) vóór verzending.
 
-Standaard boekhoudsoftware (QuickBooks, Xero, NetSuite GL) erkent financiële gebeurtenissen pas wanneer een **verkoopfactuur** of **inkoopfactuur** wordt uitgegeven. In productie-, groothandelsdistributie- en importactiviteiten is het geld echter al juridisch toegezegd op het **orderniveau**:
-
-1. **Kasuitstromen bij inkoop:** Een fabriek eist een aanbetaling van 30% bij het uitgeven van de inkooporder (PO) en een saldo van 70% bij de vrachtbrief (B/L) of de aankomst in het magazijn — weken voordat een formele AP-inkoopfactuur wordt geboekt.
-2. **Kasinstromen uit verkoop:** Een B2B-klant betaalt een aanbetaling van 25% bij bevestiging van de verkooporder (SO) en de resterende 75% vóór verzending of op basis van Net 30/60-voorwaarden na levering.
-3. **Waarom 16 weken beter is dan standaard 13-weekse modellen:** Een standaard 13-weekse (90-daagse) kasprognose voor bedrijven eindigt precies vóórdat een productierun van 60 dagen plus 30 dagen zeetransport plus de incasso van de klant op Net 30-basis is afgerond. Door het doorlopende venster uit te breiden naar **16 weken (112 dagen)** wordt de volledige kasconversiecyclus vastgelegd, van de eerste PO-aanbetaling tot de laatste klantincasso.
-
-### De kernmethodologie: deterministische kasmapping in drie fasen
-
-In plaats van kas te projecteren op basis van gemiddelden uit de omzetregel van de P&L, voert het werkboek een deterministische berekening in drie fasen uit over een schuivend venster van 16 weken ($t \in [1, 16]$):
-
-1. **Ontdubbelingsengine van verbintenis naar factuur:**
-
-$$\text{Active Cash Events} = \{ \text{Billed AR} \} \cup \{ \text{Billed AP} \} \cup \{ \text{Open SOs} \setminus \text{Invoiced SOs} \} \cup \{ \text{Open POs} \setminus \text{Billed POs} \}$$
-
-
-
-*Bedrijfseffect:* Zodra een inkooporder in je boekhoudsysteem is omgezet in een formele leveranciersfactuur, sluit de ontdubbelingsvlag de oorspronkelijke PO-regel uit, zodat de kasuitstroom nooit dubbel wordt meegeteld.
-2. **Vertaling van mijlpalen naar datumoffsets:**
-Elke actieve verbintenis wordt opgesplitst in discrete kasfasen (bijv. aanbetalingstranche + saldostranche) die op basis van operationele triggerdatums (orderdatum, geschatte verzenddatum, geschatte aankomstdatum of factuurdatum) plus contractuele betaalvoorwaarden ($\Delta \text{Days}$) aan doelweken op de kalender worden toegewezen.
-3. **Evaluatie van doorlopende wekelijkse liquiditeit & bufferdoorbraken:**
-
-$$\text{Ending Cash}_{w} = \text{Opening Cash}_{w} + \sum \text{Committed Inflows}_{w} - \sum \text{Committed Outflows}_{w}$$
-
-
-$$\text{Liquidity Variance}_{w} = \text{Ending Cash}_{w} - \text{Minimum Safe Cash Threshold}$$
-
-
-
-*Bedrijfseffect:* Elke week waarin $\text{Ending Cash}_{w} < \text{Minimum Safe Cash Threshold}$ geldt, activeert onmiddellijk een visuele waarschuwing en isoleert de exacte PO of de vertraagde AR-regel die het cash-dal in het werkkapitaal veroorzaakt.
-
----
-
-## Drie werkkapitaalvalkuilen in handmatige kasstroomspreadsheets
-
-### Valkuil 1: Vertrouwen op maandelijkse P&L- en gefactureerde AR/AP-verouderingsrapportages voor liquiditeit
-
-Standaard verouderingsrapportages voor debiteuren en crediteuren tonen alleen **gefactureerde transacties**.
-
-Denk aan een importeur die $80,000 aan niet-gefactureerde klantorderdeposito's aanhoudt en volgende maand wordt geconfronteerd met $60,000 aan contractuele fabriekssaldobetalingen bij de aankomst van de container. Geen van beide verplichtingen verschijnt op de P&L of in het standaard AP-verouderingsrapport totdat de voorraad is aangekomen en de leveranciersfacturen zijn ingevoerd. Wie de wekelijkse treasury beheert op basis van maandelijkse accrualoverzichten, blijft met het financiële team vier tot zes weken achter de werkelijke kasverbintenissen aan.
-
-### Valkuil 2: Gescheiden tracking tussen verkooporders (CRM) en inkooporders (inkoop)
-
-Wanneer het verkoopteam maandag een klantdeposito van 30% accepteert en het inkoopteam donderdag een leveranciersvooruitbetaling van 40% toezegt, putten beide acties uit dezelfde operationele bankrekening. Toch leven verkoopverbintenissen bij de meeste mkb-bedrijven in een CRM of orderblad, terwijl leveranciers-PO's in een aparte inkooptracker staan.
-
-Het bijhouden van losse spreadsheets voor klantinstromen en leveranciersuitstromen verhindert dat operators de **netto wekelijkse kaspositie** zien wanneer leverdatums zelfs maar één week verschuiven.
-
-### Valkuil 3: Cash-dalen binnen de maand die verborgen zitten in positieve maandtotalen
-
-Een maandelijks kasstroomoverzicht kan op maandafsluiting een gezond positief netsaldotonen, terwijl zich erin een fatale meerdaagse roodstand verbergt in week 2 of week 3.
-
-Wekelijkse kastekorten ontstaan uit de timingmismatch tussen zes operationele variabelen:
-
-* Openingsaldo van de operationele bankrekening
-* Ontvangstdatums van klantdeposito's en mijlpalen
-* Incassovoorwaarden voor het laatste klantsaldo (bijv. Vóór verzending vs. Net 30)
-* Datums van leveranciers-PO-vooruitbetalingen en overboekingen bij goederenontvangst
-* Uitgaven voor vracht, invoerrechten en douaneafhandeling
-* Versnelling van ordervolumes tijdens piekseizoenopbouwen
-
-Door elke verbintenis toe te wijzen aan een specifieke emmer van 7 dagen komen cash-dalen binnen de maand bloot te liggen, terwijl je nog 6 tot 10 weken hebt om over leveranciersvoorwaarden te onderhandelen, klantincasso's te versnellen of een doorlopend krediet aan te boren.
-
----
-
-## Voor wie dit Excel-sjabloon voor een 16-weekse doorlopende kasstroomprognose bedoeld is
-
-Ontworpen voor operationele financiële teams en bedrijfseigenaren die **treasuryprognoses volgens de directe methode in Microsoft Excel** nodig hebben zonder de kosten van enterprise-TMS-software:
-
-| Rol & zoekpersoon | Specifiek operationeel scenario & sjabloonuse case |
-| --- | --- |
-| **Financiële managers & controllers** *(Excel-sjabloon voor 16-weekse / 13-weekse kasstroomprognose)* | Vervang handmatige bankafstemmingen op vrijdag door een doorlopende 16-weekse liquiditeitsprognose volgens de directe methode die bufferdoorbraken 6–12 weken van tevoren signaleert. |
-| **Supply chain- & operationeel directeuren** *(kasstroom van inkooporders & tracker voor vooruitbetalingen)* | Simuleer de exacte wekelijkse kasimpact van het plaatsen van een grote seizoens-PO bij een fabriek of het uitstellen van een verzenddatum vóór het ondertekenen van leverancierscontracten. |
-| **Oprichters & CEO's met zware voorraad** *(werkkapitaal- & runwayprognose-spreadsheet)* | Onderhoud één vooruitkijkend dashboard van de netto operationele liquiditeit tijdens snelle SKU-uitbreiding, groothandelsafwikkeling en voorraadopbouwcycli. |
-| **Inkoop- & aanschafteamleads** *(planner voor leveranciersaanbetalingen & betaalvoorwaarden)* | Weeg eisen voor leveranciersvooruitbetalingen (bijv. 30/70- vs. 50/50-splitsvoorwaarden) af tegen de werkelijk geprojecteerde wekelijkse kasbeschikbaarheid. |
-| **Interim-CFO's & adviserende CPA's** *(kortetermijntreasury- & turnaroundkasmodel)* | Zet een gestandaardiseerd, audit-klaar wekelijks kasstroombeheersinstrument in voor mkb-klanten met krap werkkapitaal of rapportagecovenants van kredietverstrekkers. |
-
----
-
-## Praktijkgevallen: scenario's rond werkkapitaal & liquiditeit vóór facturatie oplossen
-
-### Scenario A: Import-/export- & groothandelsdistributeurs met 30/70-fabrieksvooruitbetalingen
-
-Importeurs betalen routinematig 30% bij het plaatsen van de PO en 70% bij de vrachtbrief of aankomst in de haven, terwijl groothandel- en retailafnemers Net 30 of Net 60 betalen na magazijnlevering. Door open PO's en groothandel-SO's vast te leggen in de **16-weekse kas-tijdlijn** ziet de controller het exacte werkkapitaal-cash-dal van 4 tot 8 weken tussen het betalen van de overzeese fabriek en het incasseren bij de binnenlandse retailer.
-
-### Scenario B: Contractfabrikanten & bouwers van maatwerkapparatuur die mijlpalenfacturering volgen
-
-Fabrikanten die meerfasenopdrachten draaien, incasseren voortgangsbetalingen van klanten (bijv. 40% aanbetaling, 30% bij subassemblage, 30% vóór verzending) terwijl ze vooraf grondstoffen inkopen. Wanneer een productiemijlpaal twee weken opschuift, verschuift het bijwerken van de geschatte verzenddatum in het werkboek automatisch de stroomafwaartse kasinstroom van de klant en wordt zichtbaar of de betalingen voor grondstoffen de minimale kasreserve zullen doorbreken.
-
-### Scenario C: Interim-CFO's die wekelijkse kaswar-rooms draaien & covenantrapportage voor kredietverstrekkers
-
-Tijdens werkkapitaalturnarounds of seizoensopnames op de kredietlijn eisen banken en managementteams een transparante wekelijkse directe kasprognose (vaak gevraagd als een rapport van 13 of 16 weken doorlopende kasstroom). Dit sjabloon biedt drill-downs op transactieniveau die precies laten zien welke klantfacturen en leveranciers-PO's de netto kasstroom van elke week aandrijven.
-
----
-
-## Wat het werkboek bijhoudt: mapping van pijnpunt naar oplossing
-
-| Pijnpunt in treasury & kasbeheer | Veelgezocht zoekvereiste | Ingebouwde oplossing van het Excel-werkboek |
-| --- | --- | --- |
-| **Niet-gefactureerde PO's ontbreken in kasprognoses** | *Open inkooporders opnemen in kasstroomprognose in Excel* | **Uniform register van open verbintenissen:** Legt gefactureerde AR, gefactureerde AP, niet-gefactureerde verkooporders en openstaande inkooporders vast in één gestructureerde invoertabel. |
-| **Dubbel tellen van PO's na facturatie** | *Dubbele PO- en factuurregistraties in kasprojectie voorkomen* | **Geautomatiseerde ontdubbeling van PO naar factuur:** Identificeert en sluit inkooporders uit die al zijn omgezet in formele AP-facturen, zodat elke dollar precies één keer wordt geteld. |
-| **Roodstanden binnen de maand & onverwachte tekorten** | *Sjabloon voor wekelijkse doorlopende kasstroomprognose met waarschuwingen bij laag kassaldo* | **Configureerbare drempelwaarschuwingslaag:** Vergelijkt de geprojecteerde weekafsluitende kas met je eigen Minimale Veilige Kassaldo en markeert overtredingsweken in realtime. |
-| **Verouderde verzend- & leveringsschattingen** | *Dynamisch kasstroommodel op basis van verzenddatums en betaalvoorwaarden* | **Geautomatiseerde mapping van voorwaarde naar week:** Vertaalt operationele datums (geschatte verzenddatum, aankomstdatum, factuurdatum) en betaalvoorwaarden naar exacte wekelijkse kas-emmers. |
-| **Trage goedkeuringscontroles vóór toezegging** | *Kasimpact van een nieuwe leveranciersinkooporder testen vóór de aankoop* | **Liquiditeitssandbox vóór de beslissing:** Voer een voorgestelde PO of klantorder in en zie onmiddellijk of de nieuwe verbintenis 6–16 weken verderop een kastekort creëert. |
-
----
-
-## Casestudy: maandelijkse accrualblindheid vs. zicht op 16 weken doorlopende kas
-
-**Bedrijfsprofiel:** Importeur van consumentengoederen met een jaaromzet van $2M–$10M, actief met gemengde klantdepositovoorwaarden, overzeese leveranciersvooruitbetalingsschema's en een slank financiële team met één manager.
-
-**Waar het operationeel misging:** Elke week besteedde de financiële manager twee uur aan het kruisverwijzen van CRM-verkooporders, ontvangen klantdeposito's, open fabrieks-PO's en vrachtaankomstschema's over losse spreadsheets. Ondanks een positieve maandelijkse netto kasstroom op papier kreeg het bedrijf in één kwartaal twee noodgevallen van kastekort — beide ontdekt minder dan 48 uur voordat de internationale leveranciersoverboekingen vervielen.
-
-### Vergelijking: losse AR/AP-spreadsheets vs. geautomatiseerd 16-weeks verbintenissenmodel
-
-| Treasuryoperatie | Handmatige losse spreadsheets (voor) | Geautomatiseerd werkboek voor 16-weekse doorlopende kasstroom (na) |
-| --- | --- | --- |
-| **Data-architectuur van verbintenissen** | Gescheiden CRM-verkoopbladen, inkoop-PO-trackers en AR/AP-exporten uit de boekhouding | **Eén uniform verbintenissenregister** met AR, AP, open SO's en open PO's, inclusief ontdubbeling |
-| **Voorbereidingstijd van de wekelijkse prognose** | ~2 uur handmatige VLOOKUP's en datumkruisverwijzingen elke vrijdag | **Minder dan 5 minuten per week**; het doorlopende 16-weekse venster wordt dynamisch bijgewerkt zodra datums worden ingevoerd |
-| **Zicht op vooruitbetalingen vóór facturatie** | Blind voor leveranciersaanbetalingen en mijlpaalsaldi totdat leveranciersfacturen worden geboekt | **Volledige mijlpaalmapping** over aanbetalingstranches, betalingen vóór verzending en leveringsoverboekingen |
-| **Detectievenster van liquiditeitstekorten** | Ontdekt 24–48 uur vóór de vervaldatum van de overboeking (gedwongen noodkredietopnames) | **6–12 weken van tevoren gesignaleerd** via geautomatiseerde waarschuwingen bij het doorbreken van de minimale kasdrempel |
-
-### Het exacte kantelpunt dat dit werkboek blootlegt
-
-Denk aan een **klantenverkooporder van $100,000** en de gekoppelde **leveranciersinkooporder van $50,000**, startend vanaf een **openingskassaldo van $10,000**:
-
-* **Leveranciers-PO-saldo ($30,000 uitstroom):** 60% vervalt bij goederenontvangst in **week 5**.
-* **Klant-SO-saldo ($70,000 instroom):** 70% vervalt vóór magazijnverzending in **week 6**.
-
-| Rapportagegranulariteit | Nettokaspositie week 5 | Nettokaspositie week 6 | Operationele conclusie |
+| Hoe je kas bijhoudt | Kassaldo week 5 | Kassaldo week 6 | Wat er met je bedrijf gebeurt |
 | --- | --- | --- | --- |
-| **Traditioneel maandelijks kasoverzicht** | *Verborgen in het maandtotaal* | **+$50,000 kas op maandafsluiting** | Vals groen licht; de financiële afdeling keurt voorwaarden goed zonder de wanbetaling halverwege de maand te zien |
-| **16-weeks doorlopend weekmodel** | **−$20,000 kastekort** ($10K − $30K) | **+$50,000 herstel** (−$20K + $70K) | **Signaleert het week 5-tekort van $20,000 5 weken van tevoren**, zodat het team de leveranciersoverboekingsvoorwaarden kan afstemmen op de klantontvangst |
+| **Standaard maandoverzicht** | *Verborgen in het maandtotaal* | **+$50,000 kas op maandafsluiting** | Ziet er op papier geweldig uit—dus je keurt de deal goed en wordt midden in de maand verrast. |
+| **Doorlopend weekmodel van 16 weken** | **-$20,000 kastekort** ($10K - $30K) | **+$50,000 herstel** (-$20K + $70K) | **Signaleert het tekort van $20,000 in week 5 vijf weken van tevoren**, zodat je tijd hebt om betaalvoorwaarden aan te passen of kortlopende financiering te regelen. |
 
 ---
 
-## Treasurynormen achter doorlopende kasprognoses volgens de directe methode
+## Hoe het model werkt onder de motorkap (gebouwd op treasury-normen)
 
-Treasuryteams van bedrijven vertrouwen op **kortetermijn-doorlopende kasstroomprognoses volgens de directe methode**, omdat accrual-resultatenrekeningen winstgevendheid meten in plaats van kasliquiditeit. Snel groeiende productbedrijven genereren vaak sterke boekhoudkundige marges terwijl ze door de timing van voorraadvooruitbetalingen zonder operationele kas komen te zitten.
+Je hoeft geen CFO van een groot bedrijf te zijn om professionele logica voor kasprognoses te gebruiken. Dit werkboek automatiseert **doorlopende kasstroomprognoses volgens de directe methode**—dezelfde praktische norm die wordt aanbevolen door de [AICPA](https://www.aicpa-cima.com) en de [Association for Financial Professionals (AFP)](https://www.afponline.org)—in drie eenvoudige, transparante stappen:
 
-De directe methode omzeilt accrual-aanpassingen en wijst **100% van de verwachte bruto kasontvangsten en bruto kasuitgaven** toe aan specifieke wekelijkse emmers:
+### 1. Automatische ontdubbeling van PO naar factuur (kas nooit dubbel tellen)
+De grootste hoofdpijn bij handmatige kasstroomspreadsheets is dubbeltelling: je legt vandaag een openstaande inkooporder vast, en wanneer de leverancier volgende maand de formele factuur stuurt, wordt die tweemaal geteld.
+- **Zo lost dit werkboek het op:** Het combineert je gefactureerde AR/AP met je niet-gefactureerde verkooporders en inkooporders. Zodra een PO of SO een officiële factuur wordt, verwijdert een eenvoudige statusvlag de regel van de open order automatisch—zodat elke dollar precies één keer wordt geteld.
 
-| Traditionele rapportagemethode | Structurele beperking in de operatie | Hoe het 16-weekse directe-methode-model dit oplost |
+### 2. Automatische mapping van datum naar week (geen handmatig kalenderwerk)
+In plaats van elke keer dat een zending vertraging oploopt formules over kalenderkolommen te slepen, voer je alleen de **operationele datum** en de **betaaltermijn** in. De spreadsheet plaatst elke aanbetaling en saldobetaling automatisch in de juiste week:
+
+| Operationele datum die je invoert | Betaaltermijn | Waar de kas automatisch terechtkomt |
 | --- | --- | --- |
-| **Indirecte kasschatting via P&L** | Vermengt boekhoudkundige nettowinst met liquide bankmiddelen; verbergt werkkapitaalpieken binnen de maand | Wijst **werkelijke gedateerde kasontvangsten en overboekingsuitgaven** week voor week toe |
-| **Dagelijkse controle van het banksaldo** | Puur achteruitkijkend; toont vereffende kas terwijl $100K+ aan toegezegde komende PO-overboekingen wordt genegeerd | Projecteert **vooruitlopende kassaldi** over de komende 16 opeenvolgende weken |
-| **Maandelijkse AR/AP-verouderingsrapportages** | Sluit niet-gefactureerde inkooporders en klantmijlpalen vóór verzending uit | Integreert **ordertoezeggingen vóór facturatie** naast gefactureerde debiteuren en crediteuren |
+| **Geschatte verzenddatum klant** | *Saldo vervalt vóór verzending* | **Kasinstroom** toegewezen aan de week direct vóór verzending |
+| **Geschatte aankomst goederen (ETA)** | *Saldo vervalt bij levering / aankomst* | **Kasuitstroom** toegewezen aan de verwachte aankomstweek in de haven/het magazijn |
+| **Factuurdatum klant** | *Net 30 dagen* | **Kasinstroom** toegewezen 4 weken na de factuurdatum |
 
-**Geraadpleegde gezaghebbende treasury- & kasbeheerraamwerken:**
+### 3. Waarom 16 weken beter is dan standaard 13-weekse kasstroomsjablonen
+Een standaard kasprognose voor ondernemingen van 13 weken (90 dagen) stopt midden in een typische fysieke productcyclus (bijv. 60 dagen productie + 30 dagen zeetransport + Net 30-incasso bij de klant). Door het doorlopende venster uit te breiden naar **16 weken (112 dagen)** dek je je volledige kasconversiecyclus:
+- **Weken 1–8 (actievenster):** Een betrouwbaar beeld op basis van bevestigde facturen, vastgelegde verzendschema's en lopende productie. Gebruik dit om overboekingen te plannen en de loonbetaling te beschermen.
+- **Weken 9–16 (besluitvenster):** Een vooruitkijkend beeld op basis van openstaande PO's en orders in de pijplijn. Gebruik dit om te testen of je een nieuwe voorraadaankoop veilig kunt financieren voordat je het contract tekent.
 
-* [AICPA: kasstroomprognoses volgens de directe methode & werkkapitaalbeheer](https://www.aicpa-cima.com)
-* [Association for Financial Professionals (AFP): normen voor kortetermijntreasury & doorlopende kasprognoses](https://www.afponline.org)
+### 4. Ingebouwde waarschuwingen voor de veiligheidsbuffer
+Elke week berekent het je lopende kaspositie ten opzichte van je eigen **Minimale Veilige Kasdrempel**:
+
+```text
+Ending Cash (Week) = Opening Cash + Expected Cash Inflows - Expected Cash Outflows
+Safety Cushion     = Ending Cash - Minimum Safe Cash Threshold
+```
+
+Zodra je geprojecteerde kas onder je veiligheidslijn zakt, markeert het dashboard direct de exacte week—zodat je kunt filteren tot de precieze PO of de vertraagde klantfactuur die de druk veroorzaakt.
 
 ---
 
-## Hoe de doorlopende horizon van 16 weken & de datumoffsetmapping werken
+## Voor wie dit sjabloon is ontworpen
 
-De prognosehorizon van 16 weken schuift week na week vooruit. Elke open order of factuur wordt aan een specifieke toekomstige kasweek toegewezen door de **operationele mijlpaaldatum** te combineren met de **contractuele betaalvoorwaarde**:
+Ontworpen voor betrokken operators en groeiende teams die **betrouwbare wekelijkse kascontrole in Excel** willen zonder een consultant in te huren of enterprise-software te kopen:
 
-| Operationele mijlpaalinvoer | Contractuele betaalvoorwaarde | Afgeleide wekelijkse kasstroomgebeurtenis in het model |
+| Jouw rol | Hoe dit sjabloon je vandaag helpt |
+| --- | --- |
+| **Oprichters & ondernemers** *(groothandel, import/export, e-commerce)* | Stop met gissen op basis van je banksaldo. Krijg een duidelijk, vooruitkijkend dashboard van je cash runway tijdens drukke voorraadopbouw. |
+| **Leidinggevenden in operations, supply chain & inkoop** *(tracking van PO's en vooruitbetalingen)* | Test de exacte kasimpact van een grote fabrieks-PO, een 30/70- versus 50/50-verdeling bij leveranciers, of een verzendvertraging van 2 weken voordat je je vastlegt. |
+| **Financieel managers & zelfstandige boekhouders** *(13-weekse / 16-weekse kasprognose)* | Breng de vrijdagse voorbereiding van je spreadsheet terug van 2 uur naar 5 minuten—en lever een schoon, direct bruikbaar wekelijks kasrapport af. |
+| **Interim-CFO's & adviseurs** *(casusruimtes voor klantkas & rapporten voor kredietverstrekkers)* | Zet een gestandaardiseerde, makkelijk uit te leggen wekelijkse kasprognose in voor mkb-klanten met krap werkkapitaal of bankcovenants. |
+
+---
+
+## Opgeloste pijnpunten in één oogopslag
+
+| Dagelijkse kasstroomhoofdpijn | Ingebouwde oplossing in het werkboek |
+| --- | --- |
+| **Niet-gefactureerde PO's ontbreken in boekhoudrapporten** | **Eén uniforme verbintenistentabel:** Volg gefactureerde AR, gefactureerde AP, niet-gefactureerde verkooporders en openstaande inkooporders in één overzichtelijk blad. |
+| **Per ongeluk een PO en de factuur ervan dubbel tellen** | **Ingebouwde ontdubbelingsvlag:** Sluit open PO's/SO's uit zodra ze formele facturen worden, zodat de totalen kloppen. |
+| **Onverwachte roodstanden midden in de maand** | **Instelbare waarschuwingen voor de veiligheidsbuffer:** Stel je minimale veilige banksaldo in en ontvang automatisch visuele waarschuwingen 6–12 weken vóór elke daling. |
+| **Verzenddatums die elke week verschuiven** | **Dynamische mapping van datumoffsets:** Wijzig één ETA of verzenddatum en de volledige 16-weekse kasprognose wordt direct herberekend. |
+| **Trage controles van "Kunnen we deze PO betalen?"** | **Kassandbox vóór de beslissing:** Voer een voorgestelde PO of groothandeldeal in en zie meteen of die later een kastekort veroorzaakt. |
+
+---
+
+## Voor vs. na: impact in de praktijk
+
+**Typisch gebruikersprofiel:** Een importeur of groothandelaar in consumentengoederen met een omzet van $2M–$10M die klantendeposito's, overzeese leveranciersvooruitbetalingen en een slanke afdeling financiën/operations van 1 persoon balanceert.
+
+| Wekelijkse kasroutine | Handmatige, losse spreadsheets (voor) | Werkboek voor 16-weekse doorlopende kasstroom (na) |
 | --- | --- | --- |
-| **Geschatte verzenddatum van de klant** | *Saldo vervalt vóór verzending* | **Kasinstroom (ontvangst)** toegewezen aan de week onmiddellijk vóór de geschatte verzending |
-| **Geschatte aankomstdatum van de goederen (ETA)** | *Saldo vervalt bij levering / aankomst* | **Kasuitstroom (leveranciersoverboeking)** toegewezen aan de geschatte aankomstweek in het magazijn/de haven |
-| **Uitgiftedatum van de klantfactuur** | *Krediettermijn van Net 30 dagen* | **Kasinstroom (ontvangst)** toegewezen 4 weken vooruit vanaf de factuurdatum |
-
-**Waarom de prognosenauwkeurigheid splitst tussen de nabije horizon (weken 1–8) en de buitenhorizon (weken 9–16):**
-
-* **Weken 1–8 (uitvoeringsvenster met hoge betrouwbaarheid):** Gedreven door bevestigde facturen, vastgelegde scheepvaartschema's en actieve inkooporders die al in productie zijn. Gebruikt voor strakke betalingsschema's, goedkeuringen van overboekingen en beslissingen over kredietlijnopnames.
-* **Weken 9–16 (venster voor strategische planning & inkoop):** Gedreven door geschatte productielevertijden en verkooporders in de pijplijn. Gebruikt om te stresstesten of nieuwe leveranciers-PO's kunnen worden gefinancierd uit de interne kasstroom voordat contracten worden getekend.
+| **Waar de data staat** | Verspreid over CRM-ordersbladen, inkoop-PO-trackers en AR/AP-exporten uit QuickBooks | **Eén uniform Excel-werkboek** met AR, AP, open SO's en open PO's |
+| **Tijd voor wekelijkse update** | ~2 uur handmatige VLOOKUP's en datumcontroles elke vrijdag | **Minder dan 5 minuten per week**—werk alleen je openingskas en verschoven ETA's bij |
+| **Zicht vóór facturatie** | Blind voor leveranciersvooruitbetalingen totdat de facturen binnenkomen | **Volledige mijlpalentracking** voor deposito's, saldi vóór verzending en overboekingen bij aankomst |
+| **Waarschuwingstijd bij tekort** | Ontdekt 24–48 uur vóór de vervaldatum van een overboeking | **6–12 weken van tevoren gesignaleerd**, met tijd om te onderhandelen of vooruit te plannen |
 
 ---
 
-## Snelle start: hoe je in 7 stappen je 16-weekse doorlopende kasstroomprognose bouwt
+## Snelle start: bouw je eerste 16-weekse prognose in 5 stappen
 
-Volg deze stapsgewijze workflow om je financiële en operationele team van reactieve banksaldocontroles naar proactief 16-weeks liquiditeitsbeheer te brengen:
-
-1. **Test verbintenissscenario's in de interactieve browserdemo**
-Open de [interactieve websimulator voor de 16-weekse doorlopende kasstroom](https://hyvoid.github.io/rolling-cashflow-forecast/) om te ontdekken hoe open PO's, klantdeposito's en verzendvertragingen de wekelijkse kas saldi in realtime verschuiven.
-2. **Configureer het openingskassaldo en de minimale veilige cashbuffer**
-Voer je huidige operationele banksaldo in, definieer je startprognosedatum op maandag en stel de **Minimale Veilige Kasdrempel** van je bedrijf in (bijv. $25,000 of 1 maand vaste loonkosten/opex).
-3. **Leg gefactureerde debiteuren (AR) en crediteuren (AP) vast**
-Voer openstaande klantfacturen en leveranciersfacturen in met hun contractuele vervaldatums om je basis-kas-tijdlijn na facturatie vast te leggen.
-4. **Voer niet-gefactureerde verkooporders (SO) en openstaande inkooporders (PO) in**
-Registreer bevestigde klantorders en actieve leveranciers-PO's samen met aanbetingspercentages, saldospercentages, geschatte verzend-/aankomstdatums en betaalvoorwaarden.
-5. **Voer de geautomatiseerde ontdubbeling van PO naar factuur uit**
-Markeer of koppel inkooporders die al door leveranciers zijn gefactureerd, zodat de ontdubbelingsengine ze uit de open verbintenissen sluit en dubbeltelling voorkomt.
-6. **Bekijk wekelijkse drempeloverschrijdingswaarschuwingen en diagnoseer cash-dalen**
-Doorloop de 16-weekse kas-tijdlijn om elke week onder je minimale buffer te vinden, filter vervolgens de verbintenistabel op dat weeknummer om de exacte leveranciers-PO of de vertraagde klantincasso te identificeren die het gat veroorzaakt.
-7. **Standaardiseer je wekelijkse kasreview met het herbruikbare Excel-werkboek**
-Zodra je de logica in de webpreview van één sessie hebt getest, **[download je het volledige, herbruikbare Excel-sjabloon voor de 16-weekse doorlopende kasstroom](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)** om je lopende bedrijfsgegevens op te slaan, de tracking van tegenpartijen aan te passen en je wekelijkse liquiditeitsreview van 5 minuten offline in Microsoft Excel uit te voeren.
-
-*Disclaimer: dit werkboek is een model voor operationele kasplanning en beslissingsondersteuning. Het vult — in plaats van vervangt — formele GAAP/IFRS-boekhoudsoftware, gecontroleerde jaarrekeningen en gelicentieerd treasury- of financieringsadvies aan.*
+1. **Download het gratis Excel-bestand**
+   Pak het vrijgegeven `.xlsx`-werkboek via de **[downloadpagina Gratis / Betaal wat je wilt](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)** (of test de logica eerst in de [browserdemo](https://hyvoid.github.io/rolling-cashflow-forecast/)).
+2. **Stel je beginsaldo en veiligheidsbuffer in**
+   Voer je banksaldo van vandaag in, je startdatum op een maandag, en je **Minimale Veilige Kasdrempel** (bijv. $25,000 of één maand loonkosten/huur).
+3. **Plak je openstaande AR & AP erin**
+   Voeg je onbetaalde klantfacturen en leveranciersrekeningen met hun vervaldatums toe om je basis-kastijdlijn te bepalen.
+4. **Leg openstaande verkooporders & leveranciers-PO's vast**
+   Voer je actieve, niet-gefactureerde orders in met aanbetaling %, saldo %, geschatte verzend-/aankomstdatums en betaalvoorwaarden. Markeer orders die al gefactureerd zijn, zodat de ontdubbelingsengine ze overslaat.
+5. **Bekijk waarschuwingen en doe een wekelijkse controle van 5 minuten**
+   Controleer het 16-weekse dashboard op weken met een rode vlag, zoek de exacte order op die de daling veroorzaakt, en neem beslissingen weken vooruit.
 
 ---
 
-## Download het volledige Excel-sjabloon
+## Download het volledige Excel-werkboek (gratis / betaal wat je wilt)
 
-Klaar om onverwachte tekorten op betaaldatums te elimineren en je AR, AP en open orderverbintenissen in één doorlopende tijdlijn te verenigen?
+Klaar om rommelige spreadsheets te vervangen door een wekelijkse kasroutine van 5 minuten waarmee je elke leveranciersoverboeking voor blijft?
 
-👉 **[Download het volledige Excel-werkboek voor de 16-weekse doorlopende kasstroomprognose](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+👉 **[Download het volledige Excel-sjabloon voor de 16-weekse doorlopende kasstroom (gratis / PWYW) →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+
+*Geen abonnement. Geen macro's. Werkt offline in Microsoft Excel—jouw eigendom om elke week opnieuw te gebruiken.*
 
 ---
 
-## Technische reikwijdte & operationele beperkingen
+## Technische reikwijdte & eerlijke beperkingen
 
-* **Afhankelijkheid van actuele data:** De prognosenauwkeurigheid hangt af van actuele operationele schattingen; niet-geregistreerde leveranciers-PO's of verouderde vrachtaankomstdatums onderschatten of verstoren de wekelijkse kasuitstromen.
-* **Wekkelijks doorlopend onderhoudsritme:** Ontworpen voor een wekelijkse verversing van 5 minuten (openingskas bijwerken, de startdatum vooruitschuiven en verschoven verzend-ETA's bijstellen).
-* **Beslissingsondersteuningslaag (geen boekhoudkundig grootboek):** Gebouwd voor vooruitkijkende liquiditeitsplanning; vervangt geen ERP-systemen, dubbele-boekhoudsoftware of wettelijke belastingregistraties.
-* **Deterministische datummapping:** Modelleert elke verbintenisstranche op een specifieke doeldatum en een specifiek bedrag; probabilistische kortingen voor late betalingen of stresstests voor orderannuleringen vereisen handmatige aanpassingen van datum/bedrag.
-* **Variantie in de buitenhorizon (weken 9–16):** Weken 1–8 weerspiegelen bijna vastgelegde verbintenissen, terwijl weken 9–16 operationele schattingen weerspiegelen die onderhevig zijn aan verschuivingen in levertijden van de toeleveringsketen.
-* **Architectuur met één basisvaluta:** Leveranciers-PO's in meerdere valuta's (bijv. USD vs. EUR/CNY) dienen te worden ingevoerd tegen je gebudgetteerde of termijnafgedekte wisselkoers in de basisvaluta.
-* **Aanbevolen operationele schaal:** Geoptimaliseerd voor mkb-bedrijven die **5 tot 50 gelijktijdige open orders/PO's** per doorlopende cyclus actief beheren in Microsoft Excel.
+Wij vinden dat praktische tools het beste werken als je precies weet waarvoor ze—en waarvoor ze niet—gebouwd zijn:
+
+- **Beslissingsinstrument, geen boekhoudsoftware:** Ontworpen voor vooruitkijkende wekelijkse kasplanning; het vult (in plaats van vervangt) QuickBooks/Xero, formele GAAP/IFRS-jaarrekeningen of gelicentieerd financieel advies aan.
+- **Gebouwd voor snel wekelijks onderhoud:** De nauwkeurigheid van de prognose hangt af van actuele openingskas, nieuwe PO's en verschoven verzend-ETA's (neemt ~5 minuten per week in beslag).
+- **Exacte datummapping:** Wijst elke betalingstranche toe aan een specifieke verwachte datum; als je late klantbetalingen wilt stresstesten, schuif je de verwachte datum eenvoudig 1–2 weken naar voren.
+- **Ideale schaal:** Geoptimaliseerd voor kleine tot middelgrote bedrijven die **5 tot 50 gelijktijdige open orders/PO's** per doorlopende cyclus beheren in één basisvaluta (voer PO's in vreemde valuta in tegen je gebudgetteerde of afgedekte wisselkoers).
+
+---
+
+## Vragen, feedback & productupdates
+
+Een vraag over hoe je dit sjabloon in je workflow past, of een idee voor een nieuwe functie? Doe mee aan het gesprek op GitHub:
+
+- **Vragen & workflowfit:** [Vraag naar ontdubbeling van PO/SO, betaalmijlpalen, AR/AP-mapping of waarschuwingen voor de kasbuffer](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideeën & verbeteringen:** [Stel nieuwe kasgebeurtenistypes, stresstests of dashboarduitvoer voor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Een bug melden:** [Dien een issue in via het formulier voor bugmeldingen](https://github.com/HyVoid/rolling-cashflow-forecast/issues/new?template=bug-report.yml)
+- **Productupdates:** [Volg verbeteringen aan het sjabloon en de release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacyherinnering: Plaats nooit echte bankafschriften, namen van klanten/leveranciers, rekeningnummers of vertrouwelijke kasgegevens. Gebruik fictieve bedragen en datums bij het delen van voorbeelden, en vermeld of je vraag over het Excel-werkboek, de browserdemo of de Google Sheets-voorbeeldversie gaat.*
+
+---
+
+## Ontdek meer direct bruikbare toolkits voor bedrijfsbeslissingen
+
+Dit gratis sjabloon voor de 16-weekse kasstroom maakt deel uit van de **Theseus Workshop Business Decision Toolbox**—een verzameling kant-en-klare Microsoft Excel-werkboeken waarmee operators echte beslissingen over prijzen, kosten, winstgevendheid en kasstroom kunnen nemen zonder vanaf een lege spreadsheet te beginnen.
+
+### Voorraad, groothandel & internationale handel
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Welke groothandelsprijzen en klantsegmenten behouden werkelijk marge als vracht, rechten, betaalvoorwaarden en valuta-effecten volledig zijn meegenomen?* Bereken landed costs per SKU, cost-to-serve en prijswaterfallen op basis van pocketmarge.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *Wat is de werkelijke nettomarge per SKU als de echte landed costs en inhoudingen van retailers zijn verwerkt?* Stem de geschatte landed costs van PO's af op werkelijke vracht, rechten, valuta-effecten en inhoudingen op retailer-uitbetalingen.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Welke handelsstromen zijn na valuta-effecten werkelijk winstgevend?* Meet de winstgevendheid van handel in meerdere valuta's binnen grensoverschrijdende activiteiten.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Welke vrachtboekingen zijn na alle kosten, toeslagen en valutaomrekening werkelijk winstgevend?* Stem omzet, COGS, bankkosten en containercosten af over transacties in gemengde valuta's.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Welke containers en klanten zijn werkelijk winstgevend over douane- en vlootactiviteiten heen?* Bundle gegevens over douaneafhandeling en vlootuitvoering in één winstgevendheidsbeeld per container.
+
+### E-commerce & retailactiviteiten
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Welke operationele verplichtingen veroorzaken de komende twaalf weken een kasprobleem?* Koppel Shopify-verkopen, banktransacties, advertentie-uitgaven en voorraadinkopen in één kasstroomkader.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is elke Shopify-webwinkel werkelijk winstgevend als de echte kosten per SKU, gedeelde uitgaven en bankkosten zijn afgestemd?* Maak van exports van meerdere winkels en bankafschriften een betrouwbare maandelijkse P&L.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Welke orders zijn werkelijk winstgevend na alle verborgen kosten en waar lekt geld weg?* Stem uitbetalingen, verzendkosten, betaalkosten en commissies van marktplaatsen af over alle kanalen.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *Wat is er deze periode werkelijk veranderd in het bedrijf, en welke producten of zoekwoorden hebben dat veroorzaakt?* Maak van Amazon Seller Central SQP- en Sellerboard-exports rapportages voor het management.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Is er genoeg betekenisvolle informatie veranderd om een prijsaanpassing te rechtvaardigen?* Stuur prijsadviezen aan met beschermingen die onnodige omzetvolatiliteit voorkomen.
+
+### Productie, orderkosten & dienstverlening
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Welke producten zijn werkelijk winstgevend nadat alle productiekosten zijn toegerekend?* Reken fabrieksarbeid, nutsvoorzieningen, overhead en materialen toe aan elke SKU.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *Wat moeten we rekenen voor een order van eigen etiketten bij elk kwantiteitsniveau?* Modelleer kosten per vierkante inch substraat, instelkosten en kortingen bij grotere aantallen.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Welke aannemersprojecten en klanten zijn na alle orderkosten werkelijk winstgevend?* Koppel offertecalculatie, uitvoering en werkelijke kostenregistratie in één werkboek.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Haalt dit bouwproject de beoogde marge als logistiek op de bouwplaats, afval en wijzigingen in vakmantarieven zijn meegenomen?* Scheid fysieke hoeveelheden van wisselende vakmantarieven en vertaal marges naar offertes voor klanten.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is de zaak werkelijk winstgevend na alle kosten voor ingrediënten, arbeid en exploitatie?* Koppel receptcalculatie, verkoop, voorraadverbruik en operationele uitgaven.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Welke reisboekingen leveren werkelijk nettowinst en positieve kasstroom op?* Volg orderkosten, brutomarges, AR/AP-afwikkeling en kasstroom in meerdere valuta's per boeking.
+
+### Kernfinanciën, budgettering & operaties met meerdere entiteiten
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *Hoe zien onze jaarrekeningen eruit onder verschillende operationele en financieringsscenario's?* Koppel omzet, uitgaven, werkkapitaal en schulden in een geïntegreerd model van 3 jaarrekeningen.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Kunnen we deze week aanwervingen, marketing en leveranciersverplichtingen aangaan zonder door onze kas heen te raken?* Volg de wekelijkse burn, varianties in de MRR/ARR-waterfall, retentie en loonkosten.
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — *Raakt ons groeiplan door de kas voordat de omzet van onze cohorten op gang komt?* Prognosticeer meerjarige cashburn, runway, unit economics en verwatering bij fondsenwerving.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Worden gedeelde kosten eerlijk over de entiteiten verdeeld?* Verdeel leveranciersfacturen over rechtspersonen en operationele activa met transparante toerekeningsregels.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *Hoeveel van de marge per gebouw is echt en hoeveel komt door toerekening van kosten vanuit het hoofdkantoor?* Verdeel gedeelde uitgaven over operationele eenheden en stem af op de totalen van het bedrijf.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Waar worden privé- en zakelijke kasstromen vermengd of verkeerd toegewezen?* Scheid privé- en zakelijke kasstromen in onafhankelijk gevolgde budgetsporen.
+
+### Vastgoed, kredietverlening & beleggingspools
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Creëert deze vastgoedovername waarde na renovatie en de gehanteerde exploitatieveronderstellingen?* Beoordeel rendementen op meergezinswoningen bij renovatiefinanciering en verschillende exploitatiescenario's.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *Wat is een pand waard volgens verschillende taxatiemethoden?* Bereken de waarde van vastgoed met meerdere methoden, inclusief belastingen en CapEx-modellering.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *Bij welke maximale grondprijs wordt dit ontwikkelingsproject bankabel?* Vergelijk referentieprijzen voor grond, schat bouwkosten en bereken drempelwaarden voor winst op kosten.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *Welke financieringsstructuur is haalbaar onder verschillende kredietnemer- en zekerheidsscenario's?* Vergelijk kredietscenario's met risico-aangepaste financieringsveronderstellingen.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *Wat krijgt elke deelnemer werkelijk op basis van zijn instapmoment en de huidige waarde van de pool?* Volg eigendom in een beleggingspool continu bij met eenhedenboekhouding op basis van NAV.
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *Wat is er vandaag werkelijk verschuldigd na jaren van overboekingen en opgelopen rente?* Stem langlopende geldoverdrachten en rente-opbouw af tot een duidelijk huidig saldo.
 
 ---
 
 ## Over Theseus Workshop
 
-Wij bouwen praktische, audit-klaar financiële en operationele Microsoft Excel-modellen voor groothandel-, productie- en operatorgedreven bedrijven die institutionele controle op treasury en boekhouding nodig hebben binnen standaard spreadsheets.
+Wij bouwen praktische, kant-en-klare Microsoft Excel-toolsets voor besluitvorming, voor ondernemers, operators en slanke financiële teams die professioneel inzicht willen zonder de prijzen van enterprise-software of ingewikkelde installaties.
 
-Elk werkboek gebruikt transparante native Excel-formules zonder zwarte-doos-macro's, waardoor financiële en operationele teams volledig inzicht hebben in elke wekelijkse kasberekening.
+Elk werkboek gebruikt **100% transparante, native Excel-formules zonder zwarte-doos-macro's**—zodat je snel antwoorden krijgt, vrij kunt aanpassen en vanaf dag één met vertrouwen beslissingen neemt.
 
-Los je complexe problemen op het gebied van werkkapitaal, voorraadinkoop of kapitaalallocatie op in spreadsheets? **[Ontdek onze volledige collectie financiële & operationele Excel-sjablonen bij Theseus Workshop →](https://www.theseusworkshop.com)**
+Op zoek naar meer direct bruikbare Excel-toolsets voor prijzen, kosten, winstgevendheid of kasstroom? **[Bekijk de volledige collectie van Theseus Workshop →](https://www.theseusworkshop.com)**
 
 ---
 
 ## Licentie
 
 Gedistribueerd onder de [Apache License 2.0 open-sourcelicentie](https://www.apache.org/licenses/LICENSE-2.0).
-
