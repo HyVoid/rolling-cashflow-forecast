@@ -16,7 +16,7 @@ A plug-and-play, **direct-method 16-week rolling cash flow forecast spreadsheet*
 
 **[Download the Complete Excel Workbook — Free / Pay What You Want →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
 
-[Try the Interactive Browser Demo](https://hyvoid.github.io/rolling-cashflow-forecast/) · [Preview the Spreadsheet in Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+[Try the Interactive Browser Demo](https://hyvoid.github.io/rolling-cashflow-forecast/)
 
 </div>
 
@@ -39,9 +39,9 @@ The **16-Week Rolling Cash Flow Forecast Workbook** turns institutional treasury
 ### Try Before You Download
 
 - **Interactive Web Simulator:** Test how supplier deposits, shipment delays, and payment terms reshape your weekly bank balance right in your browser: **[Launch Interactive 16-Week Cash Flow Demo](https://hyvoid.github.io/rolling-cashflow-forecast/)**
-- **Live Spreadsheet Preview:** Inspect the tabs, formulas, and layout before downloading the workbook: **[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1nddsow4-sc40lyc8HOY3QydzObEnN2Mx/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+- 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`rolling-cashflow-forecast`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
 
-> **Compatibility Note:** The Google Sheets link is for quick visual preview and may display occasional `#NAME?` warnings due to Excel-specific functions. Download and open the `.xlsx` file in Microsoft Excel for full automated performance.
+> **Compatibility Note:** The Google Sheets copy is generated from the master `.xlsx` workbook and may render some modern dynamic-array functions (`LET`, spilling ranges) differently. For full formula support, download it as `.xlsx` and open it in Microsoft Excel 365 / 2021+.
 
 ---
 
