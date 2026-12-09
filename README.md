@@ -1,4 +1,5 @@
 # 16-Week Rolling Cash Flow Forecast Excel Template: Direct-Method Liquidity Planner, PO Commitment Tracker & Working Capital Model
+
 <img width="1672" height="941" alt="16-Week Rolling Cash Flow Forecast Excel Template showing weekly cash inflows, supplier PO prepayments, net liquidity balance, and shortfall alerts" src="https://github.com/user-attachments/assets/d43699bc-4a15-470c-901e-7b372c953861" />
 
 <div align="center">
@@ -10,265 +11,259 @@
 ![Focus](https://img.shields.io/badge/focus-Working%20Capital%20%26%20Cash%20Flow-orange)
 ![License](https://img.shields.io/badge/license-Apache%202.0-lightgrey)
 
-**Spot cash shortfalls 6–12 weeks before they hit—without paying for bloated ERP software or building a complex financial model from scratch.**
-
-A plug-and-play, **direct-method 16-week rolling cash flow forecast spreadsheet** built in native Microsoft Excel. Designed for wholesale, import/export, e-commerce inventory, and manufacturing teams who need CFO-level cash clarity over open Purchase Orders (POs), supplier deposits, customer prepayments, and tight working capital—in 5 minutes a week.
-
-**[Download the Complete Excel Workbook — Free / Pay What You Want →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
-
-[Try the Interactive Browser Demo](https://hyvoid.github.io/rolling-cashflow-forecast/)
-
 </div>
 
----
+A plug-and-play, **direct-method 16-week rolling cash flow forecast workbook** built in 100% native Microsoft Excel (zero macros). Designed for wholesale, import/export, e-commerce inventory, and light manufacturing teams who need weekly liquidity visibility across **Accounts Receivable (AR)**, **Accounts Payable (AP)**, **unbilled Sales Orders (SO)**, and **open Purchase Orders (PO)**—so you can spot cash shortfalls 6–12 weeks ahead without enterprise ERP software.
 
-## Why Use This Template? (Corporate-Grade Cash Control Without Enterprise Software)
+Unlike standard 13-week (90-day) cash templates that cut off mid-supply-chain, this workbook tracks a full **112-day operating cycle** with automatic PO-to-invoice deduplication, dynamic date-to-week mapping, and custom minimum cash buffer alerts.
 
-If you run or manage operations for an inventory, wholesale, manufacturing, or e-commerce business, you don't need a $500/month SaaS subscription or an enterprise ERP to protect your bank account. Before you wire a factory deposit or sign your next Purchase Order, you just need one reliable answer:
-
-> **"Will we still have enough cash in the bank six to twelve weeks from now?"**
-
-The **16-Week Rolling Cash Flow Forecast Workbook** turns institutional treasury best practices into a clean, ready-to-use Excel file anyone on your team can operate on day one. Unlike basic templates or standard **13-week cash flow models**, it spans a full **112-day physical supply chain cycle**—pulling **Accounts Receivable (AR)**, **Accounts Payable (AP)**, **unbilled Sales Orders (SO)**, and **open Purchase Orders (PO)** into a single automated weekly timeline.
-
-- **Ready in 5 Minutes:** Pre-built executive dashboard, automated weekly calendar roll-forward, and instant red-flag alerts. Plug in your opening balance and active orders—no financial modeling degree required.
-- **Zero Macros, Zero Subscriptions, Zero Black Boxes:** Built with 100% transparent, native Microsoft Excel formulas. Inspect every number, customize freely, and walk into partner, supplier, or lender meetings with total confidence.
-- **Full-Featured & Actively Maintained (Free / Pay What You Want):** This is **not** a locked trial or stripped-down sample. Download the complete, unlocked `.xlsx` workbook for $0—or contribute whatever it is worth to your business.
+- **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/rolling-cashflow-forecast/) — Explore a representative cash-timing workflow in your browser to see how supplier deposits, shipment delays, and payment terms reshape weekly bank balances. This trial demonstrates the core decision logic; it does not include the full analysis capabilities of the Excel workbook.
+- **Use the Excel workbook:** [Get the Complete Excel Workbook (Free / Pay What You Want)](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow) — Download the unlocked, macro-free `.xlsx` file (`$0` or Pay What You Want) for your real weekly cash planning.
 
 ---
 
-### Try Before You Download
+## Browser Demo vs. Complete Excel Workbook at a Glance
 
-- **Interactive Web Simulator:** Test how supplier deposits, shipment delays, and payment terms reshape your weekly bank balance right in your browser: **[Launch Interactive 16-Week Cash Flow Demo](https://hyvoid.github.io/rolling-cashflow-forecast/)**
-- 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`rolling-cashflow-forecast`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
+This product is offered as **one complete, unlocked Excel edition** (distributed under a Free / Pay What You Want commercial offer), paired with a lightweight **Browser Demo** on GitHub Pages so you can test the cash-timing workflow before downloading.
 
-> **Compatibility Note:** The Google Sheets copy is generated from the master `.xlsx` workbook and may render some modern dynamic-array functions (`LET`, spilling ranges) differently. For full formula support, download it as `.xlsx` and open it in Microsoft Excel 365 / 2021+.
+| Capability / Component | Browser Demo (GitHub Pages Trial) | Complete Excel Workbook (`.xlsx`) |
+| --- | :---: | :---: |
+| **Best For** | Exploring how deposits, payment terms, and delays affect weekly cash | Running real weekly 16-week cash flow forecasts and PO affordability checks |
+| **Privacy & Offline Use** | Runs in browser for interactive walkthroughs; intended for sample testing | 100% local, offline Microsoft Excel file; your financial data stays on your device |
+| **Save & Reuse Work** | Session-based trial preview; not designed for ongoing weekly ledger storage | Save, duplicate, roll forward weekly, and customize formulas freely |
+| **16-Week Direct-Method Timeline** | Representative interactive preview | Full automated 16-week (112-day) rolling calendar engine |
+| **Unified AR / AP / Open SO / Open PO Table** | Guided sample inputs | Full multi-order commitment register (optimized for 5–50 concurrent open orders) |
+| **PO-to-Invoice Deduplication Engine** | Illustrative concept only | Included — single status flag prevents double-counting when orders convert to invoices |
+| **Dynamic Date-to-Week Offset Mapping** | Simplified scenario controls | Included — automatically maps deposits and balances from ship dates, ETAs, and Net terms |
+| **Minimum Safe Cash Buffer & Shortfall Alerts** | Basic visual balance preview | Included — customizable threshold with automated weekly safety-cushion alerts |
+| **Pre-Decision PO & Terms Sandbox** | Quick browser stress-testing | Included — test proposed factory POs or Net 60 terms against actual bank commitments |
+| **Access / Commercial Offer** | Free online walkthrough (no signup) | Free / Pay What You Want (`$0+`) unlocked `.xlsx` via the product page |
 
----
-
-## Why Profitable Businesses Still Run Out of Cash: 4 Blind Spots Most Operators Miss
-
-Every year, profitable, fast-growing product businesses hit sudden cash crunches—even with strong margins and full order books. In physical supply chains, there is a hard industry rule that rarely shows up on standard reports:
-
-> **The Timing Gap Law:** *Profit is measured by the month, but survival is measured by the week.* You commit cash in lump sums for factory deposits, pre-shipment balances, and freight weeks before your customer's payment ever hits your bank account.
-
-If you manage cash without a dedicated treasury team, it is easy to fall into **four common operational blind spots**:
-
-### Blind Spot 1: Trusting Your Bank Balance & Accounting Software (Billed vs. Committed Cash)
-Accounting tools like QuickBooks and Xero are built to record history—they only see cash **after** a formal invoice or vendor bill is issued. In inventory and trade businesses, your real cash obligations start the day a Purchase Order is signed.
-
-```text
-The Old Way: Checking Your Bank Balance & Aging Reports (Too Late to React)
-Supplier balance wire is due this Friday
--> You check your bank app and AP aging report
--> Unbilled PO deposits, factory balances, and freight wires were never on the report
--> Cash shortfall discovered 48 hours before the payment deadline
-```
-
-### Blind Spot 2: The "Monthly Total" Illusion
-Looking at a monthly P&L or a monthly cash summary hides lethal mid-month timing gaps. Even a deal that generates **+$50,000 in net cash by month-end** can bankrupt your operating account in Week 5.
-
-**A Real-World Example:** Suppose you start with **$10,000 in the bank**. You close a **$100,000 Customer Sales Order** and place a linked **$50,000 Supplier Purchase Order**:
-- **Week 5 (Cash Out):** You owe the supplier a **$30,000** balance (60%) when goods arrive.
-- **Week 6 (Cash In):** Your customer pays their **$70,000** balance (70%) prior to dispatch.
-
-| How You Track Cash | Week 5 Bank Balance | Week 6 Bank Balance | What Happens to Your Business |
-| --- | --- | --- | --- |
-| **Standard Monthly Summary** | *Hidden inside the monthly total* | **+$50,000 Month-End Cash** | Looks safe on paper—you approve the order and get blindsided mid-month. |
-| **16-Week Rolling Weekly Model** | **-$20,000 Cash Shortfall** ($10K - $30K) | **+$50,000 Recovery** (-$20K + $70K) | **Flags the $20,000 Week 5 gap five weeks early**, giving you time to adjust terms or arrange short-term funding. |
-
-### Blind Spot 3: DIY Spreadsheets That Double-Count & Break on Delays
-When operators try to fix this by listing POs and invoices in a basic spreadsheet, two things break almost immediately:
-1. **Double-Counting Cash:** You log a $40,000 open PO today. Next month, the supplier sends the official invoice—and now both lines sit in your forecast, distorting your cash balance by $40,000.
-2. **Broken Date Columns:** A factory slips production by two weeks, and suddenly you are manually cutting, pasting, and dragging formulas across 16 columns every Friday afternoon.
-
-### Blind Spot 4: The "13-Week Ceiling" & The Expensive Software Myth
-Two myths keep small and midsize teams stuck:
-- **Standard 13-week (90-day) templates stop too early.** A typical physical product cycle (e.g., 45–60 days manufacturing + 25–30 days transit + Net 30 customer terms) runs 100–120 days. A 13-week forecast cuts off right before the big balance payments or customer collections land.
-- **You don't need complex ERP software to solve a timing problem.** Enterprise cash-management suites charge thousands per year for features a lean team will never touch. Cash forecasting is fundamentally a structured timing problem—and Excel solves it faster, cleaner, and at zero recurring cost.
+> **Alternative Delivery Option (Google Sheets Copy):** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the repository name (`rolling-cashflow-forecast`) in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request a free Google Sheets copy. *(Compatibility note: The Google Sheets copy is converted from the master `.xlsx` workbook and may render modern dynamic-array functions such as `LET` and spilling ranges differently. For full calculation accuracy, download it as `.xlsx` and open it in Microsoft Excel 365 or Excel 2021+.)*
 
 ---
 
-## How the Model Works Under the Hood (Treasury Logic Made Simple)
+## What It Helps You Track
 
-You shouldn't need to hire a full-time CFO to use institutional cash forecasting standards. This workbook packages **Direct-Method Rolling Cash Flow Forecasting**—the practical short-term liquidity standard recommended by the [AICPA](https://www.aicpa-cima.com) and the [Association for Financial Professionals (AFP)](https://www.afponline.org)—into four straightforward mechanics anyone can understand and run:
+This workbook connects everyday supply chain commitments and accounting receivables into one weekly bank-balance timeline, translating operational dates into concrete cash decisions.
 
-### 1. Direct-Method Tracking (Real Bank Wires, Not Accounting Adjustments)
-Accountants often use the *Indirect Method* (starting from Net Income and adjusting for depreciation and accruals)—great for year-end tax reporting, useless for deciding whether you can wire $25,000 next Tuesday. This template uses the **Direct Method**: it maps actual cash-in and cash-out events directly to the exact week the money moves in or out of your bank account.
-
-### 2. Automatic PO-to-Invoice Deduplication (Every Dollar Counted Once)
-This workbook bridges the gap between accounting and operations by tracking **billed AR/AP** and **unbilled SOs/POs** in one unified commitment structure.
-- **How it prevents double-counting:** The moment an open Purchase Order or Sales Order converts into an official invoice, flipping a single status flag automatically excludes the unbilled line from the forecast—eliminating manual reconciliation errors.
-
-### 3. Dynamic Date-to-Week Mapping (Change One Date, Update the Whole Timeline)
-Stop doing manual calendar math whenever a shipment slips. Enter the **operational date** and **payment term**, and the workbook automatically places each deposit and balance tranche into the right calendar week:
-
-| Operational Date You Enter | Payment Term Rule | Where the Cash Lands Automatically |
+| User Question / Operational Problem | What the Workbook Handles | Output or Decision Supported |
 | --- | --- | --- |
-| **Estimated Customer Ship Date** | *Balance Due Prior to Shipment* | **Cash Inflow** mapped to the week immediately before dispatch |
-| **Estimated Goods Arrival (ETA)** | *Balance Due on Delivery / Arrival* | **Cash Outflow** mapped to the expected port or warehouse arrival week |
-| **Customer Invoice Date** | *Net 30 Days* | **Cash Inflow** mapped 4 weeks after the invoice date |
-
-### 4. The Two-Horizon 16-Week Rule & Safety Buffer Alerts
-Extending your visibility to **16 weeks (112 days)** divides your cash planning into two clear operational zones:
-- **Weeks 1–8 (Action Window):** High-certainty cash movements driven by issued invoices, locked shipping schedules, and active production. Use this window to schedule vendor wires, protect payroll, and chase late receivables.
-- **Weeks 9–16 (Decision Window):** Forward-looking visibility driven by open POs and pipeline orders. Use this window as a **pre-decision sandbox**—test whether your bank account can safely absorb a large factory PO or Net 60 buyer terms *before* you commit.
-
-Every week automatically checks your projected balance against your custom **Minimum Safe Cash Threshold**:
-
-```text
-Ending Cash (Week) = Opening Cash + Expected Cash Inflows - Expected Cash Outflows
-Safety Cushion     = Ending Cash - Minimum Safe Cash Threshold
-```
-
-The moment any future week dips below your safety line, the dashboard flags it red—letting you trace the exact PO or delayed customer payment causing the pinch 6–12 weeks early.
+| **Will we have enough cash in the bank 6–12 weeks from now?** | Rolls opening bank balance forward across 16 consecutive weeks using direct-method inflows and outflows | Weekly ending cash balance and 112-day runway visibility across full import/manufacturing cycles |
+| **What cash is already committed to unbilled supplier POs?** | Combines billed AP/AR with unbilled Sales Orders and open Purchase Orders in one commitment register | Visibility into factory deposits, pre-shipment balances, and arrival wires before vendor bills exist |
+| **Are we accidentally double-counting a PO and its supplier invoice?** | Applies a single invoice-conversion status flag to open SO and PO lines | Automatic exclusion of converted orders so every dollar is counted exactly once |
+| **How does a 2-week vessel or production delay change our bank balance?** | Dynamic date-offset rules tied to operational dates (ETA, ship date, invoice date) and payment terms | Instant timeline recalculation across all 16 weeks without cutting, pasting, or fixing columns |
+| **Which exact week will our cash dip below our safety threshold?** | Compares projected weekly ending cash against your custom Minimum Safe Cash Threshold | Red-flag shortfall alerts 6–12 weeks early, traceable to the specific order causing the pinch |
+| **Can we safely afford to place this next PO or offer Net 60 terms?** | Pre-decision sandbox entry in Weeks 9–16 (Decision Window) | Clear go / no-go visibility on deposit splits (e.g., 30/70 vs. 50/50) and credit terms before signing |
 
 ---
 
-## Pain Points Solved at a Glance
+## Quick Start Workflow
 
-| Everyday Cash Flow Headache | Built-In Workbook Solution |
-| --- | --- |
-| **Unbilled POs invisible in accounting reports** | **Unified Commitment Table:** Combine billed AR, billed AP, unbilled Sales Orders, and open Purchase Orders in one sheet. |
-| **Accidentally counting a PO and its invoice twice** | **Automatic Deduplication Flag:** Excludes open orders the instant they convert into formal invoices. |
-| **Surprise mid-month overdrafts** | **Custom Safety Buffer Alerts:** Set your minimum safe bank balance and spot breaches 6–12 weeks in advance. |
-| **Shipping dates slipping every week** | **Dynamic Date-Offset Engine:** Update one ETA or ship date, and the entire 16-week forecast recalculates instantly. |
-| **Guesswork on "Can we afford this PO?"** | **Pre-Decision Cash Sandbox:** Plug in a proposed PO or wholesale deal to see its exact impact on your future bank balance before signing. |
+Move from initial setup to a repeatable 5-minute weekly cash check-in in five steps:
 
----
-
-## Who This Template Is Built For
-
-Built for practical operators and lean teams who want **high-impact business tools without enterprise complexity or price tags**:
-
-| Your Role | How This Template Helps You Stay in Control |
-| --- | --- |
-| **Founders & SME Business Owners** *(Wholesale, Import/Export, E-Commerce)* | Replace daily bank-balance anxiety with a clear 16-week runway view—so you can grow inventory safely without guessing. |
-| **Operations, Supply Chain & Purchasing Leads** *(PO & Prepayment Tracking)* | Test the exact cash impact of a large factory order, a 30/70 vs. 50/50 deposit split, or a 2-week vessel delay before signing off. |
-| **Finance Managers & Solo Bookkeepers** *(13-Week / 16-Week Forecasting)* | Cut weekly cash-prep time from 2 hours of fragile VLOOKUPs down to 5 minutes—and deliver a clean, executive-ready weekly report. |
-| **Fractional CFOs & Business Advisors** *(SME Cash War-Rooms)* | Deploy a transparent, easy-to-explain weekly liquidity model that non-finance clients and lenders grasp immediately. |
-
----
-
-## Before vs. After: Real-World Impact
-
-**Typical User Profile:** A $1M–$15M importer, wholesaler, e-commerce brand, or light manufacturer juggling customer deposits, supplier prepayments, and a lean 1-to-2 person ops/finance desk.
-
-| Weekly Cash Routine | Disconnected Spreadsheets & Bank Checks (Before) | 16-Week Rolling Cash Flow Workbook (After) |
-| --- | --- | --- |
-| **Where Data Lives** | Scattered across CRM sheets, procurement PO logs, and QuickBooks AR/AP exports | **One unified Excel workbook** covering AR, AP, Open SOs, and Open POs |
-| **Weekly Update Time** | ~2 hours of manual copy-pasting and date checks every Friday | **Under 5 minutes per week**—just refresh opening cash and shifted ETAs |
-| **Pre-Invoice Visibility** | Blind to supplier prepayments until vendor bills arrive | **Full milestone visibility** for deposits, pre-shipment balances, and arrival wires |
-| **Shortfall Warning Time** | Discovered 24–48 hours before a wire is due | **Flagged 6–12 weeks ahead**, with calm room to negotiate terms or plan funding |
-
----
-
-## Quick Start: Build Your First 16-Week Forecast in 5 Steps
-
-1. **Download the Free Excel Workbook**
-   Grab the unlocked `.xlsx` file via the **[Free / Pay What You Want download page](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)** (or test the workflow first in the [interactive browser demo](https://hyvoid.github.io/rolling-cashflow-forecast/)).
-2. **Set Your Starting Balance & Safety Buffer**
-   Enter today's bank balance, your starting Monday date, and your **Minimum Safe Cash Threshold** (for example, $25,000 or one month of payroll and rent).
-3. **Paste In Open AR & AP**
-   Add your unpaid customer invoices and vendor bills with due dates to establish your baseline cash timeline.
-4. **Log Active Sales Orders & Supplier POs**
-   Enter unbilled orders along with deposit %, balance %, estimated ship/arrival dates, and payment terms. Mark any already-invoiced orders so the deduplication engine skips them automatically.
+1. **Download the Excel Workbook**
+   Grab the unlocked `.xlsx` file from the [Theseus Workshop product page](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow) and open it in Microsoft Excel 365 or Excel 2021+.
+2. **Set Your Starting Balance, Date & Safety Buffer**
+   Enter today's actual bank balance, your starting Monday date, and your **Minimum Safe Cash Threshold** (for example, `$25,000` or one month of payroll and rent).
+3. **Enter Open Accounts Receivable (AR) & Accounts Payable (AP)**
+   Add unpaid customer invoices and vendor bills with expected settlement dates to establish your near-term baseline cash flow.
+4. **Log Unbilled Sales Orders (SO) & Open Purchase Orders (PO)**
+   Enter active unbilled orders with deposit percentages, balance percentages, estimated ship or arrival dates, and payment terms. Flip the status flag whenever an order converts into an official invoice so the deduplication engine skips it automatically.
 5. **Review Alerts & Run a 5-Minute Weekly Check-In**
-   Scan the 16-week dashboard for red-flagged weeks, drill straight to the order causing the dip, and make confident purchasing and credit decisions weeks ahead of schedule.
+   Inspect the 16-week dashboard for weeks dipping below your safety threshold, trace the order driving the gap, and update only your opening bank balance, new orders, and shifted ETAs each week.
+
+> **Using the Browser Demo vs. the Excel Workbook:** You can use the [interactive browser trial](https://hyvoid.github.io/rolling-cashflow-forecast/) to experiment with a guided version of Steps 4 and 5 (testing how deposit splits, payment terms, and shipment delays affect weekly cash). Full multi-order AR/AP tracking, PO-to-invoice deduplication, custom safety thresholds, and saved weekly roll-forwards require the complete `.xlsx` workbook in Microsoft Excel.
 
 ---
 
-## Why Is a Complete Tool Free (Pay What You Want)?
+## The Business Logic & Methodology
 
-Many people assume a free Excel template must be a crippled teaser with hidden paywalls. **This workbook is not.** You get the complete, unlocked, macro-free `.xlsx` file—and we actively maintain and improve it over time based on user feedback.
+This workbook implements **Direct-Method Rolling Cash Flow Forecasting**—the practical short-term liquidity standard recommended by the [AICPA](https://www.aicpa-cima.com) and the [Association for Financial Professionals (AFP)](https://www.afponline.org)—adapted specifically for physical supply chains and inventory-heavy businesses.
 
-Why? Because at **Theseus Workshop**, we believe small and midsize businesses shouldn't have to pay enterprise software prices—or spend months wrestling with bloated ERP modules—just to make sound everyday commercial decisions. Giving away a genuinely useful, institutional-grade cash flow workbook is the simplest way to earn your long-term trust and show you how practical, transparent Excel tools can transform your workflow.
+### The Industry Logic Behind Rolling Cash Flow Forecasting (and 4 Costly Blind Spots)
 
-Ready to trade messy spreadsheets for a 5-minute weekly cash routine that puts you back in control?
+> **Core Operational Principle:** *Profit is measured by the month, but liquidity survival is measured by the week.* In physical supply chains, you commit cash in lump sums for factory deposits, pre-shipment balances, and freight weeks before customer payments settle in your bank account.
 
-👉 **[Get the Complete 16-Week Rolling Cash Flow Excel Template (Free / PWYW) →](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)**
+Without a dedicated treasury team, profitable product businesses frequently run into four structural blind spots:
 
-*No subscription. No macros. Works offline in Microsoft Excel—yours to keep, customize, and use every week.*
+1. **Billed vs. Committed Cash (Trusting Bank Balances & Accounting Reports)**
+   - *What happens in practice:* A supplier balance wire is due on Friday, so you check your bank app and QuickBooks/Xero AP aging report—only to realize unbilled PO deposits and pre-shipment wires were never on the report.
+   - *Why the common approach fails:* Accounting software is designed to record historical transactions after an official invoice or vendor bill is issued, not forward-looking PO commitments.
+   - *Consequence:* Cash shortfalls are discovered 24–48 hours before a wire deadline, leaving no room to negotiate terms or arrange short-term funding.
+   - *How this workbook addresses it:* Tracks billed AR/AP and unbilled SOs/POs together in one unified commitment structure.
+
+2. **The "Monthly Total" Illusion**
+   - *What happens in practice (illustrative example):* You start with `$10,000` in the bank, close a `$100,000` Customer Sales Order, and place a linked `$50,000` Supplier Purchase Order. In **Week 5**, you owe the supplier a `$30,000` (60%) arrival balance; in **Week 6**, the customer pays their `$70,000` (70%) balance prior to dispatch.
+   - *Why the common approach fails:* Monthly P&Ls and monthly cash summaries net Weeks 5 and 6 together into a healthy `+$50,000` month-end cash position, hiding the mid-month cash trough.
+   - *Consequence:* You approve the order based on monthly totals and hit an unexpected `-$20,000` overdraft in Week 5 (`$10,000 - $30,000`) before the Week 6 recovery (`-$20,000 + $70,000 = +$50,000`).
+   - *How this workbook addresses it:* Maps every payment tranche to its exact weekly bucket and flags the Week 5 gap five weeks in advance.
+
+   | Tracking Method | Week 5 Projected Balance | Week 6 Projected Balance | Operational Outcome |
+   | --- | --- | --- | --- |
+   | **Monthly Cash Summary** | *Hidden inside monthly total* | `+$50,000` Month-End Cash | Looks safe on paper; mid-month overdraft hits unexpectedly |
+   | **16-Week Rolling Weekly Model** | `-$20,000` Shortfall Alert | `+$50,000` Recovery | Flags the `$20,000` gap five weeks early so you can adjust terms or funding |
+
+3. **Double-Counting & Broken Date Columns in Ad-Hoc Spreadsheets**
+   - *What happens in practice:* You log a `$40,000` open PO in a manual sheet today; next month, the supplier sends the formal invoice and both lines remain active in the forecast—or a factory slips production by two weeks and columns have to be cut and pasted manually.
+   - *Why the common approach fails:* Static spreadsheets lack state-aware deduplication and date-driven week mapping.
+   - *Consequence:* Cash projections drift by tens of thousands of dollars, causing teams to stop trusting and updating the spreadsheet.
+   - *How this workbook addresses it:* Uses a single invoice-conversion status flag to drop unbilled POs/SOs automatically once invoiced, and recalculates weekly buckets dynamically whenever an operational date changes.
+
+4. **The "13-Week Ceiling" on Physical Supply Chains**
+   - *What happens in practice:* Standard 13-week (90-day) cash templates stop right before long manufacturing lead times (45–60 days), ocean transit (25–30 days), and Net 30 customer terms finish playing out.
+   - *Why the common approach fails:* A 90-day horizon fits service businesses, but physical product cash cycles routinely span 100–120 days.
+   - *Consequence:* Major supplier balance payments or delayed collections sit just beyond the forecast horizon until they suddenly enter the near-term window.
+   - *How this workbook addresses it:* Extends visibility to **16 weeks (112 days)**, structured into two operational horizons:
+     - **Weeks 1–8 (Action Window):** High-certainty cash movements driven by issued invoices, locked shipping schedules, and active production—used to schedule wires, protect payroll, and follow up on receivables.
+     - **Weeks 9–16 (Decision Window):** Forward-looking visibility driven by open POs and pipeline orders—used as a pre-decision sandbox before signing new supplier commitments or credit terms.
+
+### Core Treasury Mechanics Under the Hood
+
+- **Direct-Method Bank Movement:** Maps real expected cash-in and cash-out wires directly to weekly buckets rather than backing into cash from accrual Net Income (Indirect Method).
+- **Dynamic Date-to-Week Mapping:** Enter the operational milestone date and payment term, and the workbook assigns each cash tranche to its calendar week automatically:
+
+  | Operational Date Entered | Payment Term Rule | Automatic Weekly Cash Placement |
+  | --- | --- | --- |
+  | **Estimated Customer Ship Date** | *Balance Due Prior to Shipment* | **Cash Inflow** mapped to the week immediately before dispatch |
+  | **Estimated Goods Arrival (ETA)** | *Balance Due on Delivery / Arrival* | **Cash Outflow** mapped to the expected port or warehouse arrival week |
+  | **Customer Invoice Date** | *Net 30 Days* | **Cash Inflow** mapped 4 weeks after the invoice date |
+
+- **Weekly Safety Buffer Checks:** Every projected week evaluates your ending bank position against your custom liquidity floor:
+
+$$\text{Ending Cash}_{\text{week}} = \text{Opening Cash} + \text{Expected Cash Inflows} - \text{Expected Cash Outflows}$$
+
+$$\text{Safety Cushion} = \text{Ending Cash}_{\text{week}} - \text{Minimum Safe Cash Threshold}$$
+
+Whenever $\text{Safety Cushion} < 0$, the dashboard flags that week red so you can inspect the exact PO or delayed receivable driving the breach.
 
 ---
 
-## Technical Scope & Honest Limitations
+### Why Understanding Weekly Cash Timing Is Easy — But Applying It Yourself Breaks Down
 
-Practical decision tools work best when you know exactly what they are—and aren't—built to do:
+Listing cash inflows and outflows in a weekly spreadsheet seems straightforward at first. In live inventory operations, however, six interacting variables constantly shift at the same time—causing manual spreadsheets to break down within weeks:
 
-- **Operational Decision Tool, Not Accounting Software:** Built for forward-looking weekly cash planning; it complements (rather than replaces) QuickBooks/Xero, formal GAAP/IFRS financial statements, or licensed financial advice.
-- **Built for Fast Weekly Maintenance:** Forecast reliability depends on refreshing your opening bank balance, new POs, and shifted shipment ETAs (~5 minutes once a week).
-- **Exact Date Modeling:** Maps each payment tranche to a specific expected date; to stress-test slow-paying customers, simply push the expected payment date forward by 1–2 weeks.
-- **Best-Fit Scale:** Optimized for small-to-midsize businesses managing **5 to 50 concurrent open orders/POs** per rolling cycle in a single base currency (enter foreign-currency POs at your budgeted or hedged exchange rate).
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| --- | --- | --- |
+| **PO-to-Invoice Conversion** | Open POs and newly issued vendor bills overlap, silently double-counting major outflows | Single status flag automatically excludes unbilled SO/PO lines the moment they are invoiced |
+| **Shifting Shipment ETAs & Ship Dates** | A 2-week factory delay forces manual cutting, pasting, and formula dragging across 16 columns | Dynamic date-offset formulas re-bucket deposits and balances instantly when one date changes |
+| **Split Payment Milestones** | One order generates multiple cash events (e.g., 30% deposit on order, 70% balance at port arrival) that are easy to miss or misalign | Structured deposit % and balance % fields map each tranche independently to its trigger date |
+| **Rolling Calendar Roll-Forward** | Shifting "Week 1" every Monday breaks hardcoded column headers and historical references | Automated weekly calendar roll-forward updates all 16 weekly columns from a single start-date cell |
+| **Mixed Billed & Unbilled Sources** | AR/AP exports live in accounting software while open POs/SOs sit in procurement or CRM tabs | Unified commitment table consolidates AR, AP, Open SOs, and Open POs in one reconciled view |
+| **Safety Threshold Monitoring** | Teams eyeball ending balances without a consistent floor for payroll, rent, and fixed overhead | Automated weekly comparison against a user-defined Minimum Safe Cash Threshold with red-flag alerts |
 
 ---
 
-## Questions, Feedback & Ongoing Updates
+### Everyday DIY Spreadsheets vs. This Workbook
 
-We continuously refine this template so it stays simple, accurate, and practical for real-world teams. Have a question about fitting it to your workflow or an idea for an improvement? Join us on GitHub:
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+| --- | --- | --- |
+| **Consolidating Cash Data** | Scattered across CRM order sheets, procurement PO logs, bank apps, and QuickBooks/Xero exports | Single Excel workbook unifying billed AR/AP with unbilled SOs and open POs |
+| **Weekly Forecast Maintenance** | Manual copy-pasting, fragile `VLOOKUP` repairs, and column shifts every week | Designed for ~5-minute weekly refreshes: update opening cash, new orders, and shifted ETAs |
+| **Pre-Invoice Visibility** | Reliance on AP aging reports leaves factory deposits and arrival wires invisible until billed | Maps full milestone schedules (deposits, pre-shipment balances, arrival wires) upfront |
+| **Shortfall Early Warning** | Cash squeezes surface 24–48 hours before a wire due date | Flags projected safety-buffer breaches 6–12 weeks ahead for proactive term or funding decisions |
+| **Evaluating a New PO or Credit Term** | Mental estimates or ad-hoc scratchpad calculations | Built-in Weeks 9–16 decision sandbox tests exact cash impact before committing |
+
+---
+
+## Who Uses It & Where It Applies
+
+### Intended Users
+
+- **Founders & SME Business Owners** *(Wholesale, Import/Export, E-Commerce)* — Replace daily bank-balance guesswork with a structured 16-week runway view while scaling inventory.
+- **Operations, Supply Chain & Purchasing Leads** — Evaluate the weekly cash impact of a large factory PO, a 30/70 vs. 50/50 deposit split, or a 2-week vessel delay before confirming orders.
+- **Finance Managers & Solo Bookkeepers** — Standardize weekly 13-week or 16-week cash reporting in native Excel without fragile macros or hours of manual reconciliation.
+- **Fractional CFOs & Business Advisors** — Deploy a transparent, easy-to-explain weekly liquidity model that non-finance clients, partners, and lenders can review directly.
+
+### Supported Scenarios & Practical Boundaries
+
+- **Best-Fit Operating Profile:** Product-based SMEs (typically `$1M–$15M` in revenue across wholesale, importing/exporting, e-commerce inventory, or light manufacturing) managing **5 to 50 concurrent open orders/POs** per rolling cycle in a single base currency.
+- **Multi-Currency Handling:** Operates in one base reporting currency; enter foreign-currency POs or receivables using your budgeted or hedged exchange rate.
+- **Stress-Testing Late Payments:** Uses exact expected settlement dates; to model slow-paying customers, shift expected payment dates forward by 1–2 weeks.
+- **Out-of-Scope Uses:** This is an operational forward-looking cash planning tool, not accounting software. It complements—and does not replace—QuickBooks/Xero, formal GAAP/IFRS financial statements, tax filings, or licensed financial advice. Forecast reliability requires refreshing opening cash, new commitments, and shifted ETAs weekly.
+
+---
+
+## Technical Details
+
+<details>
+<summary>Expand for workbook architecture, formula compatibility, data inputs, and technical limitations</summary>
+
+### Workbook & Formula Architecture
+- **Platform:** Microsoft Excel 365 or Microsoft Excel 2021+ (`.xlsx`).
+- **Formula Engine:** 100% native Microsoft Excel formulas with zero VBA macros, zero external add-ins, and zero third-party data connectors. Uses modern dynamic-array functions (including `LET` and spilling ranges) for automated date-to-week bucketing and timeline roll-forward.
+- **Google Sheets Compatibility Note:** A Google Sheets copy converted from the master `.xlsx` file may render certain dynamic-array formulas (`LET`, spilling ranges) differently. Download as `.xlsx` and run final calculations in Microsoft Excel 365 / 2021+ for full calculation fidelity.
+
+### Core Data Inputs & Commitment Logic
+1. **Control Parameters:** Opening bank balance, starting Monday anchor date, and Minimum Safe Cash Threshold.
+2. **Billed Ledger Lines (AR / AP):** Open customer invoices and vendor bills mapped by expected due/settlement date.
+3. **Unbilled Order Commitments (Open SO / Open PO):** Order value, deposit %, balance %, operational trigger date (Estimated Ship Date, Estimated Goods Arrival / ETA, or Invoice Date), payment term rule, and an invoice-conversion status flag.
+4. **Deduplication Rule:** When an unbilled SO or PO is flagged as invoiced, the formula engine automatically excludes that commitment line from weekly aggregations so it never overlaps with the corresponding AR or AP entry.
+
+### Horizon & Alert Structure
+- **16-Week Rolling Grid (112 Days):** Divided into Weeks 1–8 (*Action Window* for near-term execution) and Weeks 9–16 (*Decision Window* for forward commitment testing).
+- **Automated Variance & Alerts:** Weekly Ending Cash and Safety Cushion recalculate automatically on every input edit, highlighting any week where projected cash falls below the Minimum Safe Cash Threshold.
+
+### Browser Demo Scope
+- The GitHub Pages browser trial (`https://hyvoid.github.io/rolling-cashflow-forecast/`) is an interactive front-end demonstration designed to illustrate how deposits, payment terms, and schedule delays impact a weekly liquidity curve. It does not replicate the full Excel workbook's AR/AP/SO/PO register, deduplication engine, or offline saved-file workflow.
+
+### Technical Scope & Limitations
+- **Recommended Scale:** Optimized for 5–50 concurrent active orders/POs per 16-week rolling cycle.
+- **Currency Model:** Single base currency per workbook (convert foreign-currency commitments at budgeted/hedged FX rates before entry).
+- **Date Precision:** Deterministic date-to-week mapping (no built-in Monte Carlo or probabilistic delay modeling; run manual sensitivity checks by shifting expected dates).
+
+</details>
+
+---
+
+## Questions, Feedback & Ongoing Product Updates
+
+This workbook is maintained and improved through practical use and user feedback. If you use the template, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
 - **Questions & workflow fit:** [Ask about PO/SO deduplication, payment milestones, AR/AP mapping, or cash buffer alerts](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest new cash event types, stress tests, or dashboard outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug:** [Submit an issue using the bug report form](https://github.com/HyVoid/rolling-cashflow-forecast/issues/new?template=bug-report.yml)
-- **Product updates:** [Follow template improvements and release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/rolling-cashflow-forecast/issues/new?template=bug-report.yml)
+- **Product updates & changelog:** [Follow template improvements and release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-*Privacy reminder: Never post real bank statements, customer/supplier names, account numbers, or confidential cash data. Use fictional amounts and dates when sharing examples, and mention whether your question refers to the Excel workbook, browser demo, or Google Sheets preview.*
-
----
-
-## Explore More Ready-to-Use Business Decision Toolkits
-
-This free 16-Week Cash Flow Template is your entry point to the **Theseus Workshop Business Decision Toolbox**—a growing library of affordable, plug-and-play Microsoft Excel toolkits across **supply chain, cash flow management, lean manufacturing, construction, and commercial compliance**. Each workbook turns specialist industry know-how into a simple, everyday decision tool so you can solve high-stakes problems without overpaying for complex software.
-
-### Inventory, Wholesale & Global Trade
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed?* Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for?* Reconcile PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Which trade flows are actually profitable after currency effects?* Measure multi-currency trade profitability across cross-border operations.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Which freight bookings are actually profitable after all costs, fees, and currency conversion?* Reconcile revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Which containers and customers are actually profitable across customs and fleet operations?* Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-
-### E-Commerce & Retail Operations
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Which operational commitments will create a cash problem in the next twelve weeks?* Connect Shopify sales, bank transactions, ad spend, and inventory purchasing into one cash flow framework.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled?* Turn multi-store exports and bank statements into a trustworthy monthly P&L.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Which orders are actually profitable after all hidden costs and where is money leaking?* Reconcile payouts, shipping, payment fees, and marketplace commissions across channels.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *What actually changed in the business this period and which products or keywords drove it?* Turn Amazon Seller Central SQP and Sellerboard exports into executive business reviews.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Has enough meaningful information changed to justify a pricing adjustment?* Govern pricing recommendations through guardrails that prevent unnecessary revenue volatility.
-
-### Manufacturing, Job Costing & Construction Operations
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Which products are actually profitable after all manufacturing costs are allocated?* Allocate factory labor, utilities, overhead, and materials to every SKU.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *What should we charge for a custom label order at each quantity tier?* Model substrate square-inch costs, setup charges, and quantity-tier discount breaks.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor projects and customers are actually profitable after all job costs?* Connect lead estimation, job execution, and actual cost tracking in one workbook.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will this construction project hit its target margin once site logistics, waste, and trade rate changes are included?* Separate physical quantities from volatile trade rates and cascade markups into client quotes.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is the shop genuinely profitable after all ingredient, labor, and operating costs?* Connect recipe costing, sales, inventory consumption, and operating expenses.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Which tour bookings actually generate net profit and positive cash flow?* Track per-booking job costs, gross margins, AR/AP settlement, and multi-currency cash flow.
-
-### Core Finance, Budgeting & Multi-Entity Operations
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *What will our financial statements look like under different operating and financing scenarios?* Link revenue, expenses, working capital, and debt into an integrated 3-statement model.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Can we make this week's hiring, marketing, and vendor commitments without running out of cash?* Track weekly burn pacing, MRR/ARR waterfall variance, retention, and payroll.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — *Will our growth plan run out of cash before cohort monetization catches up?* Forecast multi-year cash burn, runway, unit economics, and fundraising dilution.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared costs being allocated fairly across entities?* Distribute supplier invoices across legal entities and operating assets with transparent allocation rules.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *How much of each building's margin is real vs. driven by corporate cost allocation?* Allocate shared expenses across operating units while reconciling back to company totals.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Where is personal and business cash being mixed or misallocated?* Separate personal and business cash flows into independently tracked budget tracks.
-
-### Real Estate, Lending & Investment Pools
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Does this real estate acquisition create equity value after renovation and operating assumptions?* Evaluate multifamily returns under renovation financing and operating scenarios.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property worth under different valuation methods?* Calculate property value across multiple methods with tax and CapEx modeling.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *At what maximum land price does this development project become bankable?* Screen land comparables, estimate construction costs, and calculate profit-on-cost thresholds.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *What financing structure is supportable under different borrower and collateral scenarios?* Compare lending scenarios using risk-adjusted financing assumptions.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each participant actually owed based on their entry timing and current pool value?* Track investment pool ownership continuously using NAV-based unit accounting.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *What is actually owed today after years of transfers and accrued interest?* Reconcile long-term fund transfers and interest accruals into a clear current balance.
+*Privacy reminder: Share anonymized or fictional amounts and dates only. Never post real bank statements, customer or supplier names, account numbers, or confidential cash data—and please note whether your question refers to the Excel workbook, the browser demo, or the Google Sheets copy.*
 
 ---
 
 ## About Theseus Workshop
 
-**Theseus Workshop** turns specialist industry knowledge into simple, cost-friendly Microsoft Excel toolkits for SME owners, hands-on operators, and lean finance teams. Whether you are managing supply chains, cash flow, manufacturing costs, construction jobs, or commercial compliance, our goal is simple: give you professional-grade decision clarity without forcing you to pay for complex software features you will never use.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-Every workbook uses **100% transparent native Excel formulas with zero black-box macros**—built to be ready out of the box, easy to trust, and priced for real-world ROI.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets—using 100% transparent native Excel formulas with clear workflows and without unnecessary software complexity.
 
-Looking for more ready-to-use Excel toolkits across cash flow, pricing, costing, and operations? **[Browse the Full Theseus Workshop Collection →](https://www.theseusworkshop.com)**
+- **Get this tool:** [16-Week Rolling Cash Flow Forecast Excel Template](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+
+### Companion Tools
+
+Explore adjacent Excel workbooks that connect to upstream costing, pricing, trade FX, and longer-term financial planning:
+
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connects Shopify sales, bank transactions, ad spend, and inventory purchasing into a 12-week cash flow framework for e-commerce operators.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculates SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls once freight, duties, payment terms, and FX are fully costed.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions to reveal true SKU net margin.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measures multi-currency trade profitability across cross-border operations once currency effects are accounted for.
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Links revenue, expenses, working capital, and debt into an integrated 3-statement model for multi-period operating and financing scenarios.
 
 ---
 
 ## License
 
-Distributed under the [Apache License 2.0 Open Source License](https://www.apache.org/licenses/LICENSE-2.0).
+Repository documentation and browser demo materials are distributed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). For the downloadable Microsoft Excel workbook (`.xlsx`), please refer to the access terms on the [Theseus Workshop product page](https://www.theseusworkshop.com/l/16wcashflow?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=rolling-16-week-cashflow).
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your cash flow planning clearer, smoother, and more rewarding.
