@@ -243,7 +243,7 @@ Theseus Workshop turns established business and operational logic into practical
 Explore adjacent Excel workbooks that connect to upstream costing, pricing, trade FX, and longer-term financial planning:
 
 - **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connects Shopify sales, bank transactions, ad spend, and inventory purchasing into a 12-week cash flow framework for e-commerce operators.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculates SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls once freight, duties, payment terms, and FX are fully costed.
+- **[B2B-Distribution-Pricing](https://github.com/HyVoid/B2B-Distribution-Pricing)** — Calculates SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls once freight, duties, payment terms, and FX are fully costed.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions to reveal true SKU net margin.
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measures multi-currency trade profitability across cross-border operations once currency effects are accounted for.
 - **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Links revenue, expenses, working capital, and debt into an integrated 3-statement model for multi-period operating and financing scenarios.
